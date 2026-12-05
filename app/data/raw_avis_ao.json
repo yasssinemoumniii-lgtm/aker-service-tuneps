@@ -1,5 +1,413 @@
 [
   {
+    "numero_ao": "20261200465",
+    "acheteur_public": "Hôpital Habib Bourguiba Sfax",
+    "date_publication": "05/12/2026",
+    "objet_ao": "travaux de construction d’une urgence différée au CHU Habib Bourguiba de Sfax",
+    "dernier_delai": "05/01/2027 13:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200432",
+    "acheteur_public": "Institut National de Neurologie Tunis",
+    "date_publication": "05/12/2026",
+    "objet_ao": "Acquisition des lits électriques, des tables de chevet et des fauteuils de relax pour patients",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200464",
+    "acheteur_public": "Université Carthage",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Acquisition de moyens de transport pédagogiques au profit de l'Université de Carthage",
+    "dernier_delai": "06/01/2027 11:15",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200460",
+    "acheteur_public": "Institut Supérieur du Sport et de l’Education Physique de Ksar-Said",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Acquisition de mobilier de bureau au profit de l'Institut supérieur du sport et de l'éducation physique de Ksar Saïd.",
+    "dernier_delai": "04/01/2027 12:30",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200462",
+    "acheteur_public": "Commissariat régional de l’éducation de Jendouba",
+    "date_publication": "04/12/2026",
+    "objet_ao": "réhabilitation de l'école primaire rue elbelhouene Ghardimaou",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200461",
+    "acheteur_public": "Commune Gaâfour",
+    "date_publication": "04/12/2026",
+    "objet_ao": "اعلان طلب عروض عدد04/2026 لاقتناء معدات نظافة (شاحنة ضاغطة سعة 7 متر مكعب)\"غير خاضعة للاداء على القيمة المضافة\"",
+    "dernier_delai": "04/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200202",
+    "acheteur_public": "Commune de Ben Arous",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Appel à la candidature pour le choix d'un architecte ou groupement d'architectes pour élaborer des études architecturales et le suivi des travaux relatifs aux projets de réaménagement du stade municipal de Ben Arous",
+    "dernier_delai": "06/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200205",
+    "acheteur_public": "Commune de Ben Arous",
+    "date_publication": "04/12/2026",
+    "objet_ao": "APPEL A LA CANDIDATURE POUR LE CHOIX D’UN INGENIEUR CONSEIL OU UN BUREAU D’ETUDES POUR ELABORER DES ETUDES ET LE SUIVI DES TRAVAUX AUX PROJET DE REAMENAGEMENT DU STADE MUNICIPAL DE BEN AROUS",
+    "dernier_delai": "06/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200459",
+    "acheteur_public": "Agence de Mise en Valeur du Patrimoine et de la Promotion Culturelle",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Mise en place d’un Système de Gestion Commerciale (SGC) pour l’Agence de Mise en Valeur du Patrimoine et de Promotion Culturelle (AMVPPC)",
+    "dernier_delai": "07/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200458",
+    "acheteur_public": "Société Tunisienne d’Electricité et de Gaz",
+    "date_publication": "04/12/2026",
+    "objet_ao": "marché cadre annuel renouvelable deux fois maximum par tacite reconduction et ce pour une période maximale de 3 ans pour l’acquisition d’huile minérale isolante neuve pour transformateur",
+    "dernier_delai": "26/01/2027 09:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200457",
+    "acheteur_public": "Université de Monastir",
+    "date_publication": "04/12/2026",
+    "objet_ao": "اقتناء اثاث لفائدة المؤسّسات الراجعة اليها بالنظر",
+    "dernier_delai": "05/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200456",
+    "acheteur_public": "Agence de Mise en Valeur du Patrimoine et de la Promotion Culturelle",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Désignation d’un bureau / ingénieur expert-auditeur énergétique pour l’élaboration d’une étude d’audit énergétique, d’une étude technique des solutions d’optimisation énergétique et des stations photovoltaïques",
+    "dernier_delai": "05/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200455",
+    "acheteur_public": "Agence Foncière Industrielle",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Travaux de complément d’Aménagement de la Zone Industrielle OUM LAADHAM dans le Gouvernorat de SIDI BOUZID",
+    "dernier_delai": "07/01/2027 09:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200454",
+    "acheteur_public": "Commissariat Régional au Développement Agricole de Tozeur",
+    "date_publication": "04/12/2026",
+    "objet_ao": "إنجــاز (02) بئرين تعويضيتين قسط (01) : بئر توزر 14 مكرر (615 م)، قسط (02) :بئر دقاش CT1bis (300 م)، ولايــة تـــوزر",
+    "dernier_delai": "07/01/2027 09:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200450",
+    "acheteur_public": "Office de la Marine Marchande et des Ports",
+    "date_publication": "04/12/2026",
+    "objet_ao": "ACQUISITION, INSTALLATION ET MISE EN EXPLOITATION D'UN SYSTEME DE CLIMATISATION A LA SALLE DES SERVEURS DU PORT DE LA GOULETTE",
+    "dernier_delai": "13/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200449",
+    "acheteur_public": "Commissariat régional de l’éducation de Ben Arous",
+    "date_publication": "04/12/2026",
+    "objet_ao": "طلب عروض وطني عدد 13-2026 يتعلق بأشغال صيانة المؤسسات التربوية بولاية بن عروس",
+    "dernier_delai": "06/01/2027 09:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200452",
+    "acheteur_public": "Hopital de circonscription de REGUEB",
+    "date_publication": "04/12/2026",
+    "objet_ao": "معدات وتجهيزات طبية لقسم الجراحة ووحدة العمليات لسنة 2026",
+    "dernier_delai": "04/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200451",
+    "acheteur_public": "Office National de l’Artisanat",
+    "date_publication": "04/12/2026",
+    "objet_ao": "choix d'une société agrée de transport et transit au titre de la 1 ère trimètre de l'année 2027",
+    "dernier_delai": "24/12/2026 11:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200214",
+    "acheteur_public": "Hopital de circonscription de REGUEB",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Acquisition de mobilier et de matériel de nettoyage au profit du service de chirurgie et du bloc opératoire.",
+    "dernier_delai": "04/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200435",
+    "acheteur_public": "Office de la Marine Marchande et des Ports",
+    "date_publication": "04/12/2026",
+    "objet_ao": "ACQUISITION, INSTALLATION D’UNE NOUVELLE STATION RADIO (GMDSS) POUR LE REMORQUEUR «SYPHAX» AU PORT DE SFAX-SIDI YOUSSEF",
+    "dernier_delai": "12/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200447",
+    "acheteur_public": "Commissariat régional de l’éducation de Ben Arous",
+    "date_publication": "04/12/2026",
+    "objet_ao": "طلب عروض وطني عدد 12-2026 يتعلق بأشغال توسعة المؤسسات التربوية بولاية بن عروس",
+    "dernier_delai": "05/01/2027 09:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200441",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Fourniture de trois lots de briques réfractaires",
+    "dernier_delai": "06/01/2027 11:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200439",
+    "acheteur_public": "Direction Régionale de l’Equipement, de l’Habitat et de l’Aménagement du Territoire de Jendouba",
+    "date_publication": "04/12/2026",
+    "objet_ao": "أشغال معالجة انزلاق أرضي بالطريق الجهوية رقم 65 ن ك 8+800 (بني مطير) بمعتمدية فرنانة",
+    "dernier_delai": "04/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200440",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Fourniture d'un lot de pisé à liaison phosphate",
+    "dernier_delai": "12/01/2027 11:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200438",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Fourniture de trois lots de bétons",
+    "dernier_delai": "05/01/2027 11:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200437",
+    "acheteur_public": "Institut Supérieur du Sport et de l’Education Physique de Ksar-Said",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Acquisition d'équipements scientifiques au profit de l'Institut supérieur du sport et de l'éducation physique de Ksar Saïd.",
+    "dernier_delai": "05/01/2027 09:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200436",
+    "acheteur_public": "TUNISAIR",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Achat des articles et produits de nettoyage",
+    "dernier_delai": "05/01/2027 09:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200431",
+    "acheteur_public": "Caisse Nationale de la Sécurité Sociale",
+    "date_publication": "04/12/2026",
+    "objet_ao": "le choix d'ingénieurs-conseils ou de bureaux d'études pour la réalisation des études techniques ainsi que le suivi des travaux de construction du centre d'hémodialyse à la policlinique de la CNSS à METLAOUI (en trois lots séparés)",
+    "dernier_delai": "07/01/2027 12:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200433",
+    "acheteur_public": "بلدية قلعة الأندلس",
+    "date_publication": "04/12/2026",
+    "objet_ao": "خدمات الكنس اليدوي وتنظيف الأنهج والشوارع والساحات العمومية بقلعة الاندلس بعنوان سنة 2027",
+    "dernier_delai": "07/01/2027 11:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200428",
+    "acheteur_public": "Commissariat régional de l’éducation de Sidi Bouzid",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Démolition et reconstruction d’un mur de clôture à l’école primaire SIDI SALEM - SIDI BOUZID OUEST.",
+    "dernier_delai": "05/01/2027 09:30",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200426",
+    "acheteur_public": "Groupe Chimique Tunisien",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Réalisation Selon la Formule Clé en Main d'Un Réseau de Conduites en PEHD d'Adduction d'Eau de Forage avec Stations de Pompage et Ouvrages en Génie Civil pour l’Usine M’dhilla 2",
+    "dernier_delai": "04/03/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200430",
+    "acheteur_public": "Ecole Supérieure d’Agriculture du Kef",
+    "date_publication": "04/12/2026",
+    "objet_ao": "اقتناء مواد غذائية عامة لفائدة المطعم الجامعي بالمدرسة العليا للفلاحة بالكاف لسنة 2027",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200429",
+    "acheteur_public": "Institut Supérieur du Sport et de l’Education Physique de Ksar-Said",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Travaux d'aménagement des locaux de l'ISSEP",
+    "dernier_delai": "04/01/2027 09:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200427",
+    "acheteur_public": "Commissariat régional de l’éducation de Sfax 2",
+    "date_publication": "04/12/2026",
+    "objet_ao": "اقتناء الورق والحبر لفائدة المندوبية الجهوية للتربية بصفاقس2 والمؤسسات التربوية الراجعة لها بالنظر لسنة 2027",
+    "dernier_delai": "04/01/2027 09:30",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200423",
+    "acheteur_public": "Gouvernorat de Gafsa",
+    "date_publication": "04/12/2026",
+    "objet_ao": "أشغال صيانة شبكة التطهير وتصريف مياه الامطار بالمستشفى الجهوي الحسين بوزيان بقفصة للمرة الثانية",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200425",
+    "acheteur_public": "Agence Nationale pour la Maîtrise de l’Energie",
+    "date_publication": "04/12/2026",
+    "objet_ao": "la location en cloud (IaaS) pour l’hébergement de l’infrastructure de production et de secours de la plateforme e-mobility",
+    "dernier_delai": "04/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200424",
+    "acheteur_public": "Office National de l’Assainissement",
+    "date_publication": "04/12/2026",
+    "objet_ao": "TRAVAUX DE RENOVATION DES CONDUITES D’ASSAINISSEMENT DANS LES VILLES DE GROMBALIA, SOLIMAN ET MENZEL TEMIME (pour la 2 eme fois)",
+    "dernier_delai": "12/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200208",
+    "acheteur_public": "Conseil Régional du Gouvernorat de Nabeul",
+    "date_publication": "04/12/2026",
+    "objet_ao": "تهيئة ملعب حي بوادي العبيد ضمن برامج التنمية المندمجة",
+    "dernier_delai": "08/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200422",
+    "acheteur_public": "Gouvernorat de Kébili",
+    "date_publication": "04/12/2026",
+    "objet_ao": "تهيئة المنتزه العائلي ببشلي-ولاية قبلي",
+    "dernier_delai": "06/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200419",
+    "acheteur_public": "Agence Tunisienne de la Formation Professionnelle",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Acquisition d’équipements de formation en construction métallique soudure pour divers centres",
+    "dernier_delai": "18/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200421",
+    "acheteur_public": "Office National de l’Huile",
+    "date_publication": "04/12/2026",
+    "objet_ao": "Remplacement de la tôle et peinture alimentaire à l’intérieur et peinture industrielle à l’extérieur des citerne métallique à l'ONH-Sfax",
+    "dernier_delai": "05/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200420",
+    "acheteur_public": "Direction Régionale de l’Equipement, de l’Habitat et de l’Aménagement du Territoire de la Manouba",
+    "date_publication": "04/12/2026",
+    "objet_ao": "ENTRETIEN DE PISTES RURALES SITUEES AU GOUVERNORAT DE MANOUBA PROGRAMME 2026 EN 2 LOTS - LOT N°1",
+    "dernier_delai": "05/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200198",
+    "acheteur_public": "Conseil régional du gouvernorat du Kef",
+    "date_publication": "04/12/2026",
+    "objet_ao": "اشغال تهيئة وتعبيد الطرقات بمنزل سالم معتمدية تاجروين وتهيئة السوق الأسبوعية بقلعة سنان ( قسط عدد 02 )",
+    "dernier_delai": "17/12/2026 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200415",
+    "acheteur_public": "Commune de HammamChott",
+    "date_publication": "04/12/2026",
+    "objet_ao": "أشغال تهيئة و تعبيد نهج القيروان و الانهج المحيطة به ببئر الباي برنامج سنة 2026",
+    "dernier_delai": "04/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200410",
+    "acheteur_public": "Commissariat régionale de la femme famille enfance et de seniors de Médenine",
+    "date_publication": "04/12/2026",
+    "objet_ao": "اقتناء معدات ومستلزمات بعنوان برنامج التمكين الاقتصادي بولاية مدنين",
+    "dernier_delai": "22/12/2026 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200418",
+    "acheteur_public": "Hopital Ettadhamen",
+    "date_publication": "04/12/2026",
+    "objet_ao": "أشغال تهيئة اقسام بمستشفى المحلي بالتضامن و مراكز للصحة الأساسيةالتابعة له",
+    "dernier_delai": "04/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200416",
+    "acheteur_public": "Commune de Kalaa Sghira",
+    "date_publication": "04/12/2026",
+    "objet_ao": "entretien routes",
+    "dernier_delai": "04/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200187",
+    "acheteur_public": "Commune de Megrine",
+    "date_publication": "04/12/2026",
+    "objet_ao": "TRAVAUX CREATION D'UNE CIMITIERE A MEGRINE",
+    "dernier_delai": "05/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200186",
+    "acheteur_public": "Commune de Megrine",
+    "date_publication": "04/12/2026",
+    "objet_ao": "TRAVAUX AMENAGEMENT DU PARC MUNICIPAL DE MEGRINE",
+    "dernier_delai": "04/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200213",
+    "acheteur_public": "Hopital regional de jendouba",
+    "date_publication": "04/12/2026",
+    "objet_ao": "materiel medical",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "avis_ao"
+  },
+  {
+    "numero_ao": "20261200413",
+    "acheteur_public": "Conseil régional du gouvernorat du Kef",
+    "date_publication": "04/12/2026",
+    "objet_ao": "اقتناء مواد غذائية لإعاشة قوات الأمن الداخلي بالكاف",
+    "dernier_delai": "04/01/2027 10:00",
+    "categorie": "avis_ao"
+  },
+  {
     "numero_ao": "20261200412",
     "acheteur_public": "Restaurant Universitaire Sidi Bouzid",
     "date_publication": "04/12/2026",
@@ -736,14 +1144,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261200021",
-    "acheteur_public": "Office des Tunisiens à l’Etranger",
-    "date_publication": "01/12/2026",
-    "objet_ao": "استشارة حول اختيار نزل من فئة 4 نجوم فما فوق لندوة المندوبين الجهويين لديوان التونسيين بالخارج وندوة الكفاءات العلمية التونسية المقيمة بالخارج بصفاقس يومي 28 و29 ديسمبر 2026",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261200020",
     "acheteur_public": "Société Régionale de Transport de Gafsa El Gawafel",
     "date_publication": "01/12/2026",
@@ -1152,25 +1552,9 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261102687",
-    "acheteur_public": "Office des Céréales",
-    "date_publication": "30/11/2026",
-    "objet_ao": "Fourniture, extension et mise à niveau du système de câblage informatique du siège de l'Office des Céréales",
-    "dernier_delai": "20/01/2027 12:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261102686",
-    "acheteur_public": "Société des Etudes et de Promotion de Tunis Sud",
-    "date_publication": "30/11/2026",
-    "objet_ao": "Elaboration et mise en place d’un manuel de procédures pour la SEPTS",
-    "dernier_delai": "29/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261102685",
-    "acheteur_public": "Société Nationale d’Exploitation et de Distribution des Eaux",
-    "date_publication": "30/11/2026",
+    "numero_ao": "",
+    "acheteur_public": "",
+    "date_publication": "",
     "objet_ao": "AO 157/2026 pour la Conclusion d’un marché cadre pour le transport, pose et essais de conduites et constructions d’ouvrages courants & pour la réalisation de l’ensemble des travaux d'exécution des branchements neufs et l’entretien du réseau et l'exécution des branchements neufs au District de Sousse",
     "dernier_delai": "06/01/2027 09:00",
     "categorie": "avis_ao"
@@ -3184,14 +3568,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261101681",
-    "acheteur_public": "Ministère de l’Equipement, l’habitat et l’aménagement du territoire",
-    "date_publication": "20/11/2026",
-    "objet_ao": "Acquisition de véhicules de service avec une benne arrière pour l'année 2026",
-    "dernier_delai": "04/12/2026 09:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261101678",
     "acheteur_public": "Direction Régionale de l’Equipement, de l’Habitat et de l’Aménagement du Territoire de Tozeur",
     "date_publication": "19/11/2026",
@@ -3256,14 +3632,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261101664",
-    "acheteur_public": "Commune de Zarzis",
-    "date_publication": "19/11/2026",
-    "objet_ao": "Services de nettoyage de l’abattoir municipal, du marché de gros du poisson, des marchés de légumes, fruits et poissons de Zarzis ville et Al Mouanssa",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261101667",
     "acheteur_public": "Direction Régionale de l’Equipement, de l’Habitat et de l’Aménagement du Territoire de Jendouba",
     "date_publication": "19/11/2026",
@@ -3293,14 +3661,6 @@
     "date_publication": "19/11/2026",
     "objet_ao": "إعلان طلب عروض مشروع تهيئة دار الشباب الجيل الثاني جرادو زغوان",
     "dernier_delai": "18/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261101660",
-    "acheteur_public": "Ministère des Affaires Religieuses",
-    "date_publication": "19/11/2026",
-    "objet_ao": "Acquisition d’équipements informatiques au profit des agents du ministère",
-    "dernier_delai": "04/12/2026 11:00",
     "categorie": "avis_ao"
   },
   {
@@ -3392,14 +3752,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261101647",
-    "acheteur_public": "Hôpital universitaire TAHAR SFAR Mahdia",
-    "date_publication": "19/11/2026",
-    "objet_ao": "أشغال توسعة قسم طب الأسنان بالمستشفى الجامعي الطاهر صفر بالمهدية",
-    "dernier_delai": "05/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261101648",
     "acheteur_public": "Commissariat régional de l’éducation de Gabès",
     "date_publication": "19/11/2026",
@@ -3461,14 +3813,6 @@
     "date_publication": "19/11/2026",
     "objet_ao": "acquisition et installation de 57 climatiseurs",
     "dernier_delai": "09/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261101628",
-    "acheteur_public": "Société Nationale Immobilière de Tunisie du Centre",
-    "date_publication": "19/11/2026",
-    "objet_ao": "3ème avis d'appel d'offres de Travaux de construction de la résidence « LA PERLE » à Sidi abdelhamid à Sousse, composée de 30 logements sociaux collectifs, Rez de chaussée et 6 étages (R+6).",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -3701,14 +4045,6 @@
     "date_publication": "18/11/2026",
     "objet_ao": "أشغال توسعة وتهيئة وصيانة بالمدرسة الابتدائية الحلالفة",
     "dernier_delai": "18/12/2026 09:30",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261101586",
-    "acheteur_public": "Commissariat régional de l’éducation de Nabeul",
-    "date_publication": "18/11/2026",
-    "objet_ao": "صيانة المدرسة الابتدائية هنشير غرمان معتمدية الهوارية",
-    "dernier_delai": "04/12/2026 09:00",
     "categorie": "avis_ao"
   },
   {
@@ -4552,14 +4888,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261101085",
-    "acheteur_public": "Conseil Régional du Gouvernorat de Nabeul",
-    "date_publication": "13/11/2026",
-    "objet_ao": "تركيز أنظمة فولطاضوئية بمقر ولاية نابل و المعتمديات التابعة لها – قسط عدد 01 مقر الولاية و المسكن الوظيفي",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261101084",
     "acheteur_public": "Agence de Réhabilitation et de Rénovation Urbaine",
     "date_publication": "13/11/2026",
@@ -5164,7 +5492,7 @@
     "acheteur_public": "Entreprise Tunisienne des Activités Pétrolières",
     "date_publication": "11/11/2026",
     "objet_ao": "Mise en place d'un Data Center de l'ETAP",
-    "dernier_delai": "22/12/2026 09:00",
+    "dernier_delai": "05/01/2027 09:00",
     "categorie": "avis_ao"
   },
   {
@@ -5237,14 +5565,6 @@
     "date_publication": "11/11/2026",
     "objet_ao": "mission de suivi, controle et assistance technique des travaux de dédoublement de la RN1 du PK 405+500 au PK 407+000 et travaux de construction d'un ouvrage d'art sur RN1 au PK 406+200 sur oued Gabès.",
     "dernier_delai": "15/12/2026 09:30",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100645",
-    "acheteur_public": "Commissariat régional de l’éducation de l’Ariana",
-    "date_publication": "11/11/2026",
-    "objet_ao": "Travaux de construction de l'école primaire Raoued 3 à Raoued",
-    "dernier_delai": "04/12/2026 09:30",
     "categorie": "avis_ao"
   },
   {
@@ -5404,7 +5724,7 @@
     "acheteur_public": "Agence Nationale pour la Maîtrise de l’Energie",
     "date_publication": "11/11/2026",
     "objet_ao": "Diagnostic énergétique de Quatre unités de pêche en Tunisie",
-    "dernier_delai": "11/12/2026 10:00",
+    "dernier_delai": "21/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -5436,7 +5756,7 @@
     "acheteur_public": "Ministère des Affaires Sociales",
     "date_publication": "10/11/2026",
     "objet_ao": "la mise en location de matériel (Appareils respiratoires) à domicile pour les patients indigents",
-    "dernier_delai": "10/12/2026 11:00",
+    "dernier_delai": "14/12/2026 11:00",
     "categorie": "avis_ao"
   },
   {
@@ -5573,14 +5893,6 @@
     "date_publication": "10/11/2026",
     "objet_ao": "Etude de projet de R-SAEP des zones d’El Kamour-Magroun Essehla et Litaïma, Tafweya et Ksar twil de la délégation de Hassi Elfrid du Gouvernorat de Kasserine phase 2",
     "dernier_delai": "11/12/2026 09:30",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100541",
-    "acheteur_public": "Institut de Recherche Vétérinaire de Tunis",
-    "date_publication": "10/11/2026",
-    "objet_ao": "Travaux de réaménagement d'un laboratoire au centre régional des recherches vétérinaire à bousalem",
-    "dernier_delai": "04/12/2026 12:00",
     "categorie": "avis_ao"
   },
   {
@@ -5893,14 +6205,6 @@
     "date_publication": "06/11/2026",
     "objet_ao": "Travaux de démolition et de reconstruction de la bibliothèque publique de Beni Hassan",
     "dernier_delai": "07/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100462",
-    "acheteur_public": "Conseil Régional de Monastir",
-    "date_publication": "06/11/2026",
-    "objet_ao": "PROJET ENTRETIEN DE ISET KASR HELLEL",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -6236,7 +6540,7 @@
     "acheteur_public": "Régie Nationale des Tabacs et des Allumettes",
     "date_publication": "05/11/2026",
     "objet_ao": "Aquisition de 40 000 Plateaux en Polystyrène Alvéolés",
-    "dernier_delai": "07/12/2026 10:00",
+    "dernier_delai": "17/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -6296,14 +6600,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261100329",
-    "acheteur_public": "Commissariat régional des affaires et de la femme à Jendouba",
-    "date_publication": "05/11/2026",
-    "objet_ao": "تزويد مركبات الطفولة بولاية جندوبة ( مركب الطفولة جندوبة، مركب الطفولة فرنانة، مركب الطفولة غار الدماء، مركب الطفولة بوسالم) بالمواد الغذائية",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261100327",
     "acheteur_public": "Commissariat régional de l’éducation de Tataouine",
     "date_publication": "05/11/2026",
@@ -6317,14 +6613,6 @@
     "date_publication": "05/11/2026",
     "objet_ao": "اقتناء وتركيز تجهيزات هيدروميكانيكية و كهربائية على الآبار العميقة",
     "dernier_delai": "07/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100323",
-    "acheteur_public": "Commune Touiref",
-    "date_publication": "05/11/2026",
-    "objet_ao": "voiries et eclairage public aux zones d'extension de touiref",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -6368,14 +6656,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261100300",
-    "acheteur_public": "Conseil régional du gouvernorat du Kef",
-    "date_publication": "05/11/2026",
-    "objet_ao": "مشروع تهيئة وتوسعة دارالشباب بملاق نبر القسط الثاني",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261100301",
     "acheteur_public": "Société Tunisienne d’Electricité et de Gaz",
     "date_publication": "05/11/2026",
@@ -6408,30 +6688,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261100295",
-    "acheteur_public": "Société Promosport",
-    "date_publication": "05/11/2026",
-    "objet_ao": "إقتناء سيارات",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100294",
-    "acheteur_public": "Commissariat régional de l’éducation de Sfax 2",
-    "date_publication": "05/11/2026",
-    "objet_ao": "أشغال تهيئة وصيانة المدرسة الابتدائية 2مارس 1934و أشغال تهيئة وصيانة المدرسة الابتدائية مركز العجمي",
-    "dernier_delai": "04/12/2026 09:30",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100293",
-    "acheteur_public": "Commissariat régional de la femme, de la famille et de l’enfance et des personnes âgées de Kairouan",
-    "date_publication": "04/11/2026",
-    "objet_ao": "Acquisition de denrées alimentaires au profit des complexes d'enfance 2027",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261100255",
     "acheteur_public": "Office National de l’Assainissement",
     "date_publication": "04/11/2026",
@@ -6445,22 +6701,6 @@
     "date_publication": "04/11/2026",
     "objet_ao": "l’élaboration des études d’exécution pour la réhabilitation, la rénovation et l’extension de la station d’épuration de la ville de Kasserine selon le procédé boue activée faible charge , avec la mise en place d’un traitement tertiaire et d’une centrale photovoltaïque.",
     "dernier_delai": "24/12/2026 11:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261002083",
-    "acheteur_public": "Ministère de la Défense Nationale",
-    "date_publication": "04/11/2026",
-    "objet_ao": "إقتناء معدات مغاسل",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261001610",
-    "acheteur_public": "Ministère de la Défense Nationale",
-    "date_publication": "04/11/2026",
-    "objet_ao": "إقتناء (19) براكة معدنية مسبقة الصنع",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -6480,43 +6720,11 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261000406",
-    "acheteur_public": "Ministère de la Défense Nationale",
-    "date_publication": "04/11/2026",
-    "objet_ao": "إقتناء قطع غيار مولدات كهربائية لفائدة الإدارة العامة للهندسة العسكرية",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261100283",
     "acheteur_public": "CENTRE DE REEDUCATION DES ENFANTS MINEURS SOUK-JEDID",
     "date_publication": "04/11/2026",
     "objet_ao": "تزويد مركز إصلاح الأطفال الجانحين سوق الجديد بالمواد الغذائية العامة لسنة 2027 للمرة الثانية",
     "dernier_delai": "07/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261000412",
-    "acheteur_public": "Ministère de la Défense Nationale",
-    "date_publication": "04/11/2026",
-    "objet_ao": "إقتناء معدات صيانة قوارير إطفاء الحرائق",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100285",
-    "acheteur_public": "Université de la Manouba",
-    "date_publication": "04/11/2026",
-    "objet_ao": "تهيئة قاعة الاجتماعات بمقر جامعة منّوبة",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100284",
-    "acheteur_public": "Commissariat Régional au Développement Agricole de Médenine",
-    "date_publication": "04/11/2026",
-    "objet_ao": "إحداث بئر إستكشافية \" الشرف\" بعمق 1000 م بمنطقة الظاهر من معتمدية بني خداش بولاية مدنين",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -6544,43 +6752,11 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261100252",
-    "acheteur_public": "Société Tunisienne du Gazoduc Trans-Tunisien",
-    "date_publication": "04/11/2026",
-    "objet_ao": "La souscription de Contrats d’Assurances pour les Exercices 2027-2028 et 2029",
-    "dernier_delai": "04/12/2026 15:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261100249",
     "acheteur_public": "Hôpital Régional de Siliana",
     "date_publication": "04/11/2026",
     "objet_ao": "Acquisition d 'accessoires et produits d'hémodialyse pour l'hôpital régional de Siliana",
     "dernier_delai": "08/12/2026 09:30",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100245",
-    "acheteur_public": "Gouvernorat de Kairouan",
-    "date_publication": "04/11/2026",
-    "objet_ao": "Projet de Construction de 2 Réservoirs d'Eau Hôpital Universitaire « IBN JAZZAR » - Kairouan",
-    "dernier_delai": "04/12/2026 09:30",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100151",
-    "acheteur_public": "Institut Mohamed Kassab d’Orthopédie à Ksar Saïd",
-    "date_publication": "04/11/2026",
-    "objet_ao": "Acquisition des réactifs et consommables nécessaires",
-    "dernier_delai": "05/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100243",
-    "acheteur_public": "Conseil Régional du gouvernorat de Mednine",
-    "date_publication": "04/11/2026",
-    "objet_ao": "أشغال استكمال بناء مركب الطفولة بأجيم (قسط ملعب الرياضة)",
-    "dernier_delai": "04/12/2026 09:30",
     "categorie": "avis_ao"
   },
   {
@@ -6600,14 +6776,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261100133",
-    "acheteur_public": "Ministère de la Défense Nationale",
-    "date_publication": "04/11/2026",
-    "objet_ao": "L'acquisition des chemins de câble avec couvercle usage extérieur.",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261100152",
     "acheteur_public": "Commissariat Régional au Développement Agricole de Béja",
     "date_publication": "04/11/2026",
@@ -6621,30 +6789,6 @@
     "date_publication": "04/11/2026",
     "objet_ao": "اقتناء مواد مكتبية و مستلزمات الاعلامية لفائدة المندوبية الجهوية للتربية بقبلي لسنة 2027",
     "dernier_delai": "07/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100134",
-    "acheteur_public": "Ministère de la Défense Nationale",
-    "date_publication": "04/11/2026",
-    "objet_ao": "La fourniture des chauffe-eaux",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100149",
-    "acheteur_public": "Société Régionale de Transport Gouvernorat de Médenine",
-    "date_publication": "04/11/2026",
-    "objet_ao": "FOURNITURE DES BATTERIES",
-    "dernier_delai": "04/12/2026 09:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100148",
-    "acheteur_public": "Conseil Régional de Monastir",
-    "date_publication": "04/11/2026",
-    "objet_ao": "Construction Du Siège Régional De La Brigade De Maintien de l’Ordre à Monastir",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -6677,22 +6821,6 @@
     "date_publication": "04/11/2026",
     "objet_ao": "تهيئة وصيانة وتوسعة بالمدرسة الابتدائية الجميعات السواسي",
     "dernier_delai": "08/12/2026 09:30",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100142",
-    "acheteur_public": "Commune Monastir",
-    "date_publication": "04/11/2026",
-    "objet_ao": "travaux de réhabilitation du parquet de la salle omnisport Mustapha ben jannet à Monastir",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100141",
-    "acheteur_public": "Société Tunisienne du Gazoduc Trans-Tunisien",
-    "date_publication": "04/11/2026",
-    "objet_ao": "Acquisition des tickets restaurants et cadeaux au profil des agents de la SOTUGAT",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -6736,22 +6864,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261100113",
-    "acheteur_public": "Conseil Régional de Tunis",
-    "date_publication": "03/11/2026",
-    "objet_ao": "Aménagement du foyer universitaire Ras Tabia Bloc B et D et Entrée principale – tranche 01",
-    "dernier_delai": "04/12/2026 10:30",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100112",
-    "acheteur_public": "centre de formation et de préparation des sportifs d'élite el menzah",
-    "date_publication": "03/11/2026",
-    "objet_ao": "اقتناء أزياء وأحذية وأثاث رياضي للفائدة الرياضيين المنتمين لمركز تكوين وإعداد رياضيي النخبة بالمنزه",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261100076",
     "acheteur_public": "Société Tunisienne des Marchés de Gros",
     "date_publication": "03/11/2026",
@@ -6773,30 +6885,6 @@
     "date_publication": "03/11/2026",
     "objet_ao": "recrutement d'un bureau de formation",
     "dernier_delai": "26/12/2026 17:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100108",
-    "acheteur_public": "Conseil Régional de Tunis",
-    "date_publication": "03/11/2026",
-    "objet_ao": "تهيئة وتوسعة محكمة الناحية بباب بنات تونس قسط 2.",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100106",
-    "acheteur_public": "Société Régionale de Transport Gouvernorat du Kef",
-    "date_publication": "03/11/2026",
-    "objet_ao": "acquisition habillement( pour les année 2025-2026) pour 4éme fois",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100104",
-    "acheteur_public": "Centre Informatique du Ministère de la Santé",
-    "date_publication": "03/11/2026",
-    "objet_ao": "L’acquisition et l’installation de deux solutions de sécurité informatique",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -6864,46 +6952,6 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261100043",
-    "acheteur_public": "Conseil régional du gouvernorat du Kef",
-    "date_publication": "03/11/2026",
-    "objet_ao": "مشروع تهيئة مقر المركز الحدودي ﺑالطويرف",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100074",
-    "acheteur_public": "Agence Tunisienne de la Coopération Technique",
-    "date_publication": "03/11/2026",
-    "objet_ao": "Acquisition d’équipements et de matériels informatiques.",
-    "dernier_delai": "04/12/2026 09:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100045",
-    "acheteur_public": "Conseil régional du gouvernorat du Kef",
-    "date_publication": "03/11/2026",
-    "objet_ao": "أشغال تهيئة وتعبيد المسالك الريفية وإحداث منشآت مائية ضمن البرنامج الجهوي للتنمية لولاية الكاف لسنة 2025موزعة في أربعة أقساط",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100071",
-    "acheteur_public": "Centre Culturel International De Hammamet Maison De La Méditerrané Pour La Culture",
-    "date_publication": "03/11/2026",
-    "objet_ao": "Tenue et assistance des travaux comptables Et Elaboration des états financiers Pour les exercices : 2019- 2020 – 2021 -2022-2023-2024-2025-2026",
-    "dernier_delai": "04/12/2026 11:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100066",
-    "acheteur_public": "Conseil Régional du Gouvernorat de Nabeul",
-    "date_publication": "03/11/2026",
-    "objet_ao": "الصيانة العامة لتجهيزات منظومة الماء الصالح للشرب بالوسط الريفي بكامل ولاية نابل",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261100062",
     "acheteur_public": "Direction Régionale de l’Equipement, de l’Habitat et de l’Aménagement du Territoire de Gabès",
     "date_publication": "02/11/2026",
@@ -6912,59 +6960,11 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261100060",
-    "acheteur_public": "Gouvernorat de Kairouan",
-    "date_publication": "02/11/2026",
-    "objet_ao": "Alimentation en Eau Potable de Douar Souaydia, Douar Mokaddem et Douar Sehilet à la délégation de Sbikha",
-    "dernier_delai": "04/12/2026 11:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100059",
-    "acheteur_public": "Gouvernorat de Kairouan",
-    "date_publication": "02/11/2026",
-    "objet_ao": "Fourniture et installation des équipements d'irrigation par pivot pour prison El Houareb",
-    "dernier_delai": "04/12/2026 11:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261100041",
     "acheteur_public": "Ministère de l’Agriculture",
     "date_publication": "02/11/2026",
     "objet_ao": "Réhabilitation de la conduite Bellassoued Nebhana gouvernorat de Zaghouan",
     "dernier_delai": "08/12/2026 10:30",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100015",
-    "acheteur_public": "Hôpital régional de Tozeur",
-    "date_publication": "02/11/2026",
-    "objet_ao": "20261000067-00 - FOUNITURE BESOINS DE RESTAURANT DE L 'HOPITAL 2027",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100021",
-    "acheteur_public": "Commune menzel bouzaiene",
-    "date_publication": "02/11/2026",
-    "objet_ao": "إنجاز أشغال تعبيد طرقات و ترصيف ببلدية منزل بوزيان و تهيئة ساحة سوق القلال",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100017",
-    "acheteur_public": "Conseil régional de Sidi Bouzid",
-    "date_publication": "02/11/2026",
-    "objet_ao": "أشغال بناء مبيت بسرية الأنياب بفوج التدخل للحرس الوطني بلسودة للمرة الثانية",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261100002",
-    "acheteur_public": "Hôpital Militaire Principal d’Instruction de Tunis",
-    "date_publication": "02/11/2026",
-    "objet_ao": "إقتناء مستلزمات طبية لفائدة قسم جراحة الشرايين وزرع الأعضاء",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -7020,7 +7020,7 @@
     "acheteur_public": "Société Tunisienne d’Electricité et de Gaz",
     "date_publication": "29/10/2026",
     "objet_ao": "Acquisition de mobilier de bureau.",
-    "dernier_delai": "08/12/2026 09:00",
+    "dernier_delai": "06/01/2027 09:00",
     "categorie": "avis_ao"
   },
   {
@@ -7029,14 +7029,6 @@
     "date_publication": "29/10/2026",
     "objet_ao": "FOURNITURE ET DÉPLOIEMENT D’UNE SOLUTION DE SÉCURITÉ PÉRIMÉTRIQUE DU SYSTÈME D’INFORMATION DE LA SOCIÉTÉ DES TRANSPORTS DE TUNIS",
     "dernier_delai": "08/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261002862",
-    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
-    "date_publication": "29/10/2026",
-    "objet_ao": "Prestation de services des opérations de transit, dédouanement et transport des marchandises importées",
-    "dernier_delai": "04/12/2026 11:00",
     "categorie": "avis_ao"
   },
   {
@@ -7060,7 +7052,7 @@
     "acheteur_public": "Office de l’Aviation Civile et des Aéroports",
     "date_publication": "27/10/2026",
     "objet_ao": "FOURNITURE, INSTALLATION D’UN SYSTÈME DE GESTION DU TRAFIC AÉRIEN, D’EQUIPEMENTS RADAR ET D’UN RÉSEAU DE TRANSMISSION DE DONNEES",
-    "dernier_delai": "15/12/2026 10:00",
+    "dernier_delai": "20/01/2027 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -7156,7 +7148,7 @@
     "acheteur_public": "Office National de l’Assainissement",
     "date_publication": "21/10/2026",
     "objet_ao": "la réalisation des travaux d'exécution des réseaux primaires d’assainissement en eaux usées de la ville de Soukra dans le gouvernorat de l’Ariana- Tranche 1 : Fourniture, transport et pose de conduites, génie civil et équipement des stations de pompage.",
-    "dernier_delai": "08/12/2026 10:00",
+    "dernier_delai": "30/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -7200,27 +7192,11 @@
     "categorie": "avis_ao"
   },
   {
-    "numero_ao": "20261001811",
-    "acheteur_public": "Société de Transport du Sahel",
-    "date_publication": "19/10/2026",
-    "objet_ao": "صفقة اطارية لاقتناء زخارف و وسادات الفرامل لسنوات 2027-2028-2029",
-    "dernier_delai": "04/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
     "numero_ao": "20261001607",
     "acheteur_public": "Office National de l’Assainissement",
     "date_publication": "16/10/2026",
     "objet_ao": "la réalisation des travaux du réseau de transfert des eaux usées brutes et épurées, de génie civil, fourniture, montage et essais des équipements électromécaniques de la station d’épuration de Dahmani / El Ksour",
     "dernier_delai": "22/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261001600",
-    "acheteur_public": "Centre mahmoud yacoub d’assistance medicale urgente",
-    "date_publication": "16/10/2026",
-    "objet_ao": "تغذية المرضى المقيمين وأطباء الاستمرار",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
@@ -7317,14 +7293,6 @@
     "date_publication": "08/10/2026",
     "objet_ao": "اختيار مقاولة لإتمام أشغال تهيئة وتوسعة للمرة الثانية مركز التكوين والتدريب المهني بطبرقة إختصاص ب0– صنف4 على الأقل أو تحالف شركات تونسية ب 0 صنف 4 على الأقل وشركات سعودية بأفضلية 10 بالمائة ومركز التكوين والتدريب المهني بدوز. إختصاص ب0– صنف5 على الأقل أو تحالف شركات تونسية ب 0 صنف 5 على الأقل وشركات سعودية بأفضلية 10 بالمائة",
     "dernier_delai": "10/12/2026 10:00",
-    "categorie": "avis_ao"
-  },
-  {
-    "numero_ao": "20261000818",
-    "acheteur_public": "Office National de la Télédiffusion",
-    "date_publication": "08/10/2026",
-    "objet_ao": "l’acquisition d’une matrice vidéo 128x128 pour le centre NODAL",
-    "dernier_delai": "04/12/2026 10:00",
     "categorie": "avis_ao"
   },
   {
