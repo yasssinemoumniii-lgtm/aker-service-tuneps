@@ -1,5 +1,2301 @@
 [
   {
+    "numero_consultation": "S20261202648",
+    "acheteur_public": "Institut Supérieur des Technologies de l’Information et de la Communication",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Aménagement de l'administration",
+    "dernier_delai": "14/12/2026 12:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202649",
+    "acheteur_public": "Institut Supérieur de Gestion Industrielle de Sfax",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACQUISITION DE 3 HAUT PARLEURS",
+    "dernier_delai": "17/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202647",
+    "acheteur_public": "Société Nationale des Chemins de Fer Tunisiens",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "HUILE POUR LOCOMOTIVES",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202646",
+    "acheteur_public": "Institut Supérieur des Sciences Infirmières de Gabès",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "SABOT MEDICAL",
+    "dernier_delai": "14/12/2026 13:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202645",
+    "acheteur_public": "Faculté de Pharmacie de Monastir",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Achat meuble et bureaux pour la nouvelle administration",
+    "dernier_delai": "16/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202643",
+    "acheteur_public": "Institut Supérieur des Technologies de l’Information et de la Communication",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Achat de fournitures et d'équipements",
+    "dernier_delai": "14/12/2026 12:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202644",
+    "acheteur_public": "Faculté de Pharmacie de Monastir",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Achat ensemble de bureaux de direction",
+    "dernier_delai": "16/12/2026 09:16",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202642",
+    "acheteur_public": "Prison Houareb",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "تجديد شبكة التلفاز لفائدة سجن الهوارب",
+    "dernier_delai": "15/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202641",
+    "acheteur_public": "Hopital Régional de Jammel",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "demande des prix pou un contrat de maintenance des equipements froids a l hopital de jemmel",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202640",
+    "acheteur_public": "Prison civile Mornaguia",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Evacuation des eaux usées, des boues et au dégagement des canalisations pour le benefit de la prison de Mornaguia.",
+    "dernier_delai": "25/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202639",
+    "acheteur_public": "Commissariat régional de la femme, de la famille et de l’enfance de Nabeul",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "كراء مستلزمات واقتناء جوائز وهدايا مندوبية المراة والاسرة نابل",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202638",
+    "acheteur_public": "Société d’Exploitation du Canal et des Adductions des Eaux du Nord",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Travaux d’aménagement des oueds traversés par la conduite Nebhana Par des ouvrages en Gabions (Pour la deuxième fois)",
+    "dernier_delai": "24/12/2026 16:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202637",
+    "acheteur_public": "Télévision Tunisienne",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition Lustre Grand Format ( Suivant Model Ci-Joint )",
+    "dernier_delai": "14/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202636",
+    "acheteur_public": "Commune de Megrine",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACQUISITION PANNEAUX DE SIGNALISATION \"STOP\"",
+    "dernier_delai": "13/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202635",
+    "acheteur_public": "Société d’Exploitation du Canal et des Adductions des Eaux du Nord",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "TRAVAUX DE REPARATION DU TRANSFORMATEUR TRIPHASE 1600KVA DE LA STATION DE POMPAGE FONDOUK DJEDID",
+    "dernier_delai": "21/12/2026 16:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202634",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "GOUJON POUR REMORQUE SELON SPECIFICATION TECHNIQUES EN PIECE JOINTE",
+    "dernier_delai": "23/12/2026 12:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202632",
+    "acheteur_public": "Prison Civile De Sfax",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Semainier + Bloc éphéméride",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202631",
+    "acheteur_public": "Institut Supérieur de Gestion Industrielle de Sfax",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "fabrication d'éprouvettes au profit de l'Institut Supérieur de Gestion Industrielle de Sfax",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202633",
+    "acheteur_public": "Gouvernorat de Jendouba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "الدراسية الجيوتقنية لتهيئة مركز الصحة الأساسية بسطفورة",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202630",
+    "acheteur_public": "Télévision Tunisienne",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition Controleur DMX RGB 512 3,4 A",
+    "dernier_delai": "14/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202629",
+    "acheteur_public": "Gouvernorat de Jendouba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "الرفع الطبوغرافي لتهيئة مركز الصحة الأساسية بسطفورة",
+    "dernier_delai": "22/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202628",
+    "acheteur_public": "Institut Salah Azaïez",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Consultation n°117/2026 relative l’acquisition des dispositifs médicaux",
+    "dernier_delai": "16/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202627",
+    "acheteur_public": "Groupement de Santé de Base de Ben Arous",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Destruction Produits Chimique Périmés",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202625",
+    "acheteur_public": "Gouvernorat de Jendouba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "الرفع الطبوغرافي حول تسييج مركز الصحة الأساسية بحليمة وجنتورة فرنانة",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202624",
+    "acheteur_public": "Hôpital Régional de Ben Arous",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "fourniture et pose des rideaux pour divers services",
+    "dernier_delai": "15/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202616",
+    "acheteur_public": "Office National de l’Huile",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACHAT DE FLEXIBLES EN CAOUTCHOUC ALIMENTAIRE",
+    "dernier_delai": "08/01/2027 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202617",
+    "acheteur_public": "Centre National de Transfusion Sanguine",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition de Réactifs et Accessoires de laboratoire",
+    "dernier_delai": "12/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202621",
+    "acheteur_public": "Commune de Nabeul",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition des brouetts de 600 litres pour la 4 éme fois",
+    "dernier_delai": "14/12/2026 10:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202619",
+    "acheteur_public": "بلدية المنيهلة",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Achat de pièces de rechange pour un véhicule de type Peugeot 404, immatriculé 219933-02, pour la troisième fois",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202622",
+    "acheteur_public": "Compagnie des Phosphates de Gafsa",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اصلاح السيارات مازدا رقم 09363072",
+    "dernier_delai": "29/12/2026 10:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202620",
+    "acheteur_public": "Gouvernorat de Jendouba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "الرفع الهندسي لتهيئة مركز الصحة الأساسية بسطفورة",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202618",
+    "acheteur_public": "Hôpital Régional Slim Hadhari de Kerkennah",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "réactif et consommable HBA1c avec mise à la disposition d'un analyseur",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202615",
+    "acheteur_public": "Commune de Sakiet Ezzit",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "أشغـال حفر و بناء قبور بالمقبرة البلدية بساقية الزيت",
+    "dernier_delai": "18/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202614",
+    "acheteur_public": "Centre de Traumatologie et des Grands Brûles",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "la Fourniture et installation d’un Fibroscope d’intubation 2eme fois",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202613",
+    "acheteur_public": "Hôpital Mongi Slim à la Marsa",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "MATERIELS BUREAUTIQUES",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202612",
+    "acheteur_public": "Centre de Maternité et de Néonatalogie",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition dispositifs médicaux",
+    "dernier_delai": "12/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202611",
+    "acheteur_public": "السجن المدني ببرج العامري",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء دجاج روتي",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202610",
+    "acheteur_public": "السجن المدني ببرج العامري",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء مرطّبات",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202609",
+    "acheteur_public": "Groupement de santé de base Jbeniana",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "acquisition d'un rechaud gaz au profit de groupement de santé de base jebeniana",
+    "dernier_delai": "14/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202608",
+    "acheteur_public": "Groupement santé de base jendouba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "لوازم طبية مستشفى بوسالم",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202607",
+    "acheteur_public": "Groupement santé de base jendouba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "achat d'un onduleur",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202606",
+    "acheteur_public": "Direction régionale de la santé de ben arous",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "CAMPAGNE GEOTECHNIQUE POUR L'AMENAGEMENT DE CENTRE DE SANTE DE BASE MHAMDIA",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202605",
+    "acheteur_public": "Office de l’Aviation Civile et des Aéroports",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACQUISITION DE BETON BITUMINEUX (182-2026)",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202604",
+    "acheteur_public": "Office de l’Aviation Civile et des Aéroports",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACQUISITION DE PIECES DE RACHANGE MECANIQUES DE CLIMATISATION (183-2026)",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202603",
+    "acheteur_public": "PRISON CIVIL MAHDIA",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "pose et fourniture chauffe bains",
+    "dernier_delai": "17/12/2026 08:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202602",
+    "acheteur_public": "Office de la Marine Marchande et des Ports",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "FOURNITURE ET POSE D’UNE PLAQUE DE SIGNALISATION DIRECTIONNELLE DE 5 DIRECTIONS AU PORT DE BIZERTE",
+    "dernier_delai": "11/12/2026 15:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202600",
+    "acheteur_public": "Conseil régional de Gabès",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "إقتناء آواني أكل لفائدة الحرس الوطني بقابس في قسطين",
+    "dernier_delai": "15/12/2026 08:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202601",
+    "acheteur_public": "Hôpital Mahmoud El Matri de l’Ariana",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition de matériels informatique",
+    "dernier_delai": "12/12/2026 10:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202599",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Achat d'un lots de matériels pour équipe électrique",
+    "dernier_delai": "22/12/2026 09:55",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202598",
+    "acheteur_public": "Office de la Marine Marchande et des Ports",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "FOURNITURE ET POSE D’UN COMPRESSEUR D’AIR POUR CHAQUE REMORQUEUR « RAFRAF » ET « JOUMINE »",
+    "dernier_delai": "14/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202569",
+    "acheteur_public": "Centre National de Formation et de Perfectionnement",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء اثاث مكاتب",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202597",
+    "acheteur_public": "Centre de Traumatologie et des Grands Brûles",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition des barrettes mémoires pour serveur",
+    "dernier_delai": "17/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202596",
+    "acheteur_public": "PRISON CIVIL MAHDIA",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "مواد لورشة الأليمنيوم",
+    "dernier_delai": "16/12/2026 08:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202594",
+    "acheteur_public": "Observatoire National de la Jeunesse",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition de PC bureautique –pc portable –photocopieuse noir et blanc et divers",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202595",
+    "acheteur_public": "Cité universitaire ibn jazzar",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "مواد تنظيف صناعية",
+    "dernier_delai": "22/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202593",
+    "acheteur_public": "Office de la Marine Marchande et des Ports",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "TRAVAUX DE REPARATION DU LOCAL CO2 DU REMORQUEUR JOUMINE",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202591",
+    "acheteur_public": "Clinique Hospitalo-universataire de médecine dentaire de monastir",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition des blouses blanches et champs médicales",
+    "dernier_delai": "19/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202592",
+    "acheteur_public": "Hôpital Abderrahmane Mami de Pneumophistiologie",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "TABLIER PLASTIQUE A USAGE UNIQUE",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202590",
+    "acheteur_public": "Hôpital Aziza Othmana de Tunis",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Travaux de fourniture et pose de système de contrôle d’accès aux divers services à l’EPS Aziza Othmana.(2fois)",
+    "dernier_delai": "22/12/2026 09:02",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202589",
+    "acheteur_public": "Hôpital Sahloul de Sousse",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Traitement de déchets septique d'activité sanitaire et fourniture de consommable",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202587",
+    "acheteur_public": "Ministère de l’Intérieur",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "CONTRÔLE DES TRAVAUX DU PROJET REAMENAGEMENT DU PARKING DE LA MINISTERE DE L’INTERIEUR",
+    "dernier_delai": "16/12/2026 17:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202588",
+    "acheteur_public": "Hôpital Mongi Slim à la Marsa",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "PINCES A CLIP",
+    "dernier_delai": "10/12/2026 12:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202586",
+    "acheteur_public": "Institut Supérieur de Gestion Industrielle de Sfax",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "achat de poubelles de 120 litres",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202585",
+    "acheteur_public": "المستشفى المحلي بالوسلاتية",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "achat materiaux de quaincaillerie",
+    "dernier_delai": "28/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202584",
+    "acheteur_public": "Hôpital régional de kébili",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء لوازم المـــكاتب لفائدة المستشفــــــــــى الجهوي بقبلـــــي خلال سنة 2027",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202582",
+    "acheteur_public": "المستشفى المحلي بالوسلاتية",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "achat materiaux de netoyage",
+    "dernier_delai": "23/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202581",
+    "acheteur_public": "Hôpital régional de kébili",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء مطبوعــــــــــات إدارية لفائدة المستشفــــــــــى الجهوي بقبلي خلال سنة 2027.",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202580",
+    "acheteur_public": "Hôpital régional de kébili",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء لـــــــــــــوازم الإعلامية لفائدة المستشفـــــــــى الــــــــجهوي بقبلي خلال سنة 2027",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202579",
+    "acheteur_public": "المستشفى المحلي بالوسلاتية",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "achat fourniture de bureau",
+    "dernier_delai": "23/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202573",
+    "acheteur_public": "Cité universitaire ibn jazzar",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "مواد صحية",
+    "dernier_delai": "20/12/2026 08:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202578",
+    "acheteur_public": "Ministère de la Défense Nationale",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "القيام بأشغال تهيئة سكن رجال الجيش فو 91 سند مدنين.",
+    "dernier_delai": "18/12/2026 10:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202575",
+    "acheteur_public": "Hôpital régional de kébili",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء مستلزمــــات السيارات لفائدة المستشفــــــــــى الجهوي بقبلي خلال سنة 2027",
+    "dernier_delai": "23/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202574",
+    "acheteur_public": "Commissariat Régional au Développement Agricole de Béja",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "دراسة التهيئة المندمجة التشاركية لـ 1800 هك من الغابات بولاية باجة (جبل وشتاتة بمعتمدية نفزة)",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202572",
+    "acheteur_public": "Hôpital de circonscription de Korba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Aquisition du memble en faveur de l'hopital de korba",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202570",
+    "acheteur_public": "Ministère de la Défense Nationale",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "القيام بأشغال تهيئة نادي ضباط الصف بالفو 91 سند مدنين.",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202525",
+    "acheteur_public": "مركز الاحاطة و التوجيه الاجتماعي بسوسة",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "consultation d'achat des produits alimentaires",
+    "dernier_delai": "21/12/2026 23:59",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202571",
+    "acheteur_public": "Institut Pasteur de Tunis",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Batterie étanche 12V 76AH pour onduleur serveur téléphonique au profit de l'institut pasteur de Tunis",
+    "dernier_delai": "11/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202568",
+    "acheteur_public": "Institut Préparatoire aux Etudes d’Ingénieur Nabeul",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "RECRUTEMENT D’UN ORGANISME CERTIFICATEUR ACCRÉDITÉ POUR LA CERTIFICATION DU SMOE DE L’IPEIN SELON LA NORME ISO 21001:2018",
+    "dernier_delai": "16/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202567",
+    "acheteur_public": "GROUPEMENT DE SANTE DE BASE DE L’ARIANA",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACQUISITION MEUBLE",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202566",
+    "acheteur_public": "Ministère de la Défense Nationale",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "القيام بأشغال تهيئة مطعم بالفوج 43 مدفعية مدنين.",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202565",
+    "acheteur_public": "Agence Tunisienne de la Coopération Technique",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition d'Écran publicitaire tactile",
+    "dernier_delai": "21/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202547",
+    "acheteur_public": "Hôpital chebba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "levé topographique hc Melloulech",
+    "dernier_delai": "19/12/2026 08:05",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202553",
+    "acheteur_public": "GROUPEMENT DE SANTE DE BASE DE L’ARIANA",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACQUISITION IMPRIMANTES",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202545",
+    "acheteur_public": "Prison sers",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "echafaudage aluminium",
+    "dernier_delai": "14/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202546",
+    "acheteur_public": "Institut Pasteur de Tunis",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Fourniture et pose filtre a charbon actif hotte chimique pour l'institut pasteur de Tunis",
+    "dernier_delai": "11/12/2026 15:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202544",
+    "acheteur_public": "Centre de Biotechnologie de Sfax",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "acquérir et installer et mise en marche le Matériels informatiques : Ordinateur Portable Modèle M1 et M2 au profit CBS",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202541",
+    "acheteur_public": "Présidence de la République",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition d'équipements pour bateaux",
+    "dernier_delai": "18/12/2026 09:15",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202543",
+    "acheteur_public": "Commissariat regionale de la jeunesse et des sports sousse",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Travaux de réaménagement maison des jeunes Ennfidha (Isolation d'espace radio web)",
+    "dernier_delai": "14/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202542",
+    "acheteur_public": "Hôpital De Circonscription Bechir Bennaceur Ben Aoun",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "معدات التنظيف",
+    "dernier_delai": "23/12/2026 10:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202540",
+    "acheteur_public": "Commune de Kairouan",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Consultation étude et suivi du rond-point Sobhanalah - Kairouan",
+    "dernier_delai": "23/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202538",
+    "acheteur_public": "Hôpital De Circonscription Bechir Bennaceur Ben Aoun",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "نفقات التنظيف (مواد التعقيم)",
+    "dernier_delai": "23/12/2026 10:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202539",
+    "acheteur_public": "Société Tunisie Autoroutes",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Demande offre de prix 13-353618",
+    "dernier_delai": "14/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202536",
+    "acheteur_public": "Centre de greffe de Moelle osseuse",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition des accessoires et des matériels médicales",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202537",
+    "acheteur_public": "Prison de jendouba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "استشارة خاصة باقتناء مرطبات",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202535",
+    "acheteur_public": "Hôpital Universitaire Med Taher Maamouri de Nabeul",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Réparation ambulance et microbus",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202534",
+    "acheteur_public": "Office des Terres Domaniales",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Révision moteur et réparation train avant et arrière d'une voiture \"peugeot Partner\" n°11-354064",
+    "dernier_delai": "14/12/2026 11:45",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202533",
+    "acheteur_public": "Société Tunisie Autoroutes",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Demande offre de prix 13-353622",
+    "dernier_delai": "14/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202532",
+    "acheteur_public": "Prison de jendouba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "استشارة خاصة باقتناء دجاج روتي",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202531",
+    "acheteur_public": "Hôpital De Circonscription Bechir Bennaceur Ben Aoun",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "نفقات التنظيف (مواد التنظيف)",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202530",
+    "acheteur_public": "Société Tunisie Autoroutes",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Demande offre de prix 13-353531",
+    "dernier_delai": "14/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202529",
+    "acheteur_public": "Institut Salah Azaïez",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "acquisition des consommables pour cytocentrifugeuse",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202527",
+    "acheteur_public": "Hôpital De Circonscription Bechir Bennaceur Ben Aoun",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "FOURNITURES DE BUREAU",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202528",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "LOT DE PIECES ELECTRIQUES",
+    "dernier_delai": "22/12/2026 09:40",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202526",
+    "acheteur_public": "Société Tunisie Autoroutes",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Demande offre de prix 13-350378",
+    "dernier_delai": "14/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202262",
+    "acheteur_public": "Hôpital régional de Tozeur",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "C44-3-2026 HABILLEMENT OUVRIERS ET AGENT D'ACCUIEL 2026",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202524",
+    "acheteur_public": "Commune de Sidi Bou Said",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "استشارة تتعلق باقتناء وتركيز أجهزة تكييف للمرة الثانية",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202269",
+    "acheteur_public": "Hôpital régional de Tozeur",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "c40-2-2026 réparation des bras d'anesthésie et chirurgie bloc ophtalmolgie",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202523",
+    "acheteur_public": "Commune de Kebili",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "تشذيب أشجار",
+    "dernier_delai": "16/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202521",
+    "acheteur_public": "Société Tunisie Autoroutes",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Demande offre de prix 13-353591",
+    "dernier_delai": "14/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202520",
+    "acheteur_public": "Présidence de la République",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition Boite pâté chien à la volaille",
+    "dernier_delai": "16/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202522",
+    "acheteur_public": "ولاية منوبة",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "مراقبة ومتابعة مشاريع إحداث شبكات التنويرالعمومي بالمناطق الريفية بولاية منوبة- البرنامج الجهوي للتنمية لسنة 2025",
+    "dernier_delai": "24/12/2026 17:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202519",
+    "acheteur_public": "Ecole Supérieur de Commerce de Tunis",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACQUISITION DU MATERIELS INFORMATIQUE LABO LARIMRAF",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202512",
+    "acheteur_public": "Agence nationale de la cybersécurité",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Impression des supports de sensibilisation",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202518",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "HUILE HYDRAULIQUE HFC",
+    "dernier_delai": "21/12/2026 09:55",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202517",
+    "acheteur_public": "المستشفى المحلي بالساحلين",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition de Pneumatiques",
+    "dernier_delai": "22/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202516",
+    "acheteur_public": "ولاية منوبة",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء مواد صحية وحديدية",
+    "dernier_delai": "24/12/2026 17:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202514",
+    "acheteur_public": "Direction régionale de la santé de zaghouan",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "أشغال تهيئة بالإدارة الجهوية للصحة بزغوان",
+    "dernier_delai": "24/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202510",
+    "acheteur_public": "Centre National de Formation de Formateurs et d’Ingénierie de Formation",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition d’une solution logicielle de gestion intégrée des immobilisations, de terminaux mobiles (PDA) et d’une imprimante à code-barres",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202513",
+    "acheteur_public": "Société Nationale de Distribution de Pétrole",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ETUDE DE MISE A NIVEAU DU SYSTEME DE PROTECTION CONTRE LA FOUDRE DIVERS SITES AGILAIR",
+    "dernier_delai": "21/12/2026 09:23",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202515",
+    "acheteur_public": "Société Nationale du Transport Inter-Urbain",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Travaux de rénovation de 255 sièges voyageurs (5 jeux) pour autocars de la SNTRI",
+    "dernier_delai": "25/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202511",
+    "acheteur_public": "Office National de la Protection Civile",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "مشروع تهيئة قاعة العمليات بالإدارة الجهوية للحماية المدنية بسيدي بوزيد",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202509",
+    "acheteur_public": "Agence Tunisienne de la Formation Professionnelle",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Consultation poisson et fruits de mer au profit de UHR SFAX",
+    "dernier_delai": "05/01/2027 08:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202507",
+    "acheteur_public": "Société Nationale du Transport Inter-Urbain",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition des fauteuils et chaises de bureau pour les locaux de la SNTRI",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202508",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Solution de tracking pour le parc automobile",
+    "dernier_delai": "21/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202506",
+    "acheteur_public": "Trésorerie Régionale de Nabeul",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "achat des meubles",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202505",
+    "acheteur_public": "Société Nationale du Transport Inter-Urbain",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "fourniture des plaquettes de frein origine pour Volvo B9R",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202504",
+    "acheteur_public": "Compagnie des Phosphates de Gafsa",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء غازات مختلفة",
+    "dernier_delai": "21/12/2026 16:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202502",
+    "acheteur_public": "Prison civile Mornaguia",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Recharge et l'entretien des extincteurs pour le benefit de la prison de Mornaguia.",
+    "dernier_delai": "25/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202503",
+    "acheteur_public": "Agence des Ports et des Installations de la Pêche",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Renouvellement des Licences de la Solution Anti-virus",
+    "dernier_delai": "24/12/2026 12:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202501",
+    "acheteur_public": "Prison de jendouba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "استشارة خاصة بصيانة معدات المطبخ",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202500",
+    "acheteur_public": "Direction régionale de la santé de zaghouan",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "تهيئة بمركز الصحة الأساسية بئر الشاوش (الناظور. زغوان)",
+    "dernier_delai": "24/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202499",
+    "acheteur_public": "Hôpital Habib Thameur de Tunis",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACQUISITION Mobilier de bureau",
+    "dernier_delai": "15/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202498",
+    "acheteur_public": "Institut Supérieur des Etudes Technologiques en Communications de Tunis",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Consultation N34-2026 pour l'acquisition d'équipements de sonorisation, d'éclairage scénique et de matériels sportifs au profit de l'ISET'COM",
+    "dernier_delai": "28/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202490",
+    "acheteur_public": "Prison Civile De Sfax",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "إقتناء الات طابعة حراريّة",
+    "dernier_delai": "14/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202497",
+    "acheteur_public": "Hôpital Habib Thameur de Tunis",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACQUISITION Mobilier médicale",
+    "dernier_delai": "15/12/2026 10:34",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202493",
+    "acheteur_public": "Direction Régionale de l’Equipement, de l’Habitat et de l’Aménagement du Territoire de Medenine",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "أشغال تهيئة مدخل المدينة وجزر دوران بولاية مدنين برنامج 2026",
+    "dernier_delai": "22/12/2026 17:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202496",
+    "acheteur_public": "Commune de Soukra",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Fourniture, confection et pose d'une séparation en aluminium au poste de la police municipale de la Soukra",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202495",
+    "acheteur_public": "Ministère de la Défense Nationale",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ACQUISITION DU MATERIEL DE POMPAGE (sbeitla)",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202492",
+    "acheteur_public": "Commune sidi Bouzid",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء المواد الحديدية و الصحية و مواد الدهن و معدات النظافة لسنة 2027",
+    "dernier_delai": "25/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202494",
+    "acheteur_public": "Société Régionale de Transport de Béjà",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "achat ralentisseur complet Mercedes OC 500",
+    "dernier_delai": "11/12/2026 12:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202475",
+    "acheteur_public": "Commune Teboulbou",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء زي الشغل لفائدة العملة ببلدية تبلبو قابس",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202491",
+    "acheteur_public": "Gouvernorat de Tataouine",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "أشغال هدم و إعادة بناء السور الخارجي بمقر معتمدية ذهيبة",
+    "dernier_delai": "29/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202486",
+    "acheteur_public": "Commissariat régional de l’éducation de Tataouine",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "expertise et controle technique de deux salles de classes et un dépot a l'ecole primaire 02 mars dhiba",
+    "dernier_delai": "18/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202489",
+    "acheteur_public": "Société Tunisienne des Indsutries de Raffinage",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Réparation du traceur HP 525",
+    "dernier_delai": "21/12/2026 15:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202487",
+    "acheteur_public": "Centre de Recherche en Numérique de Sfax",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Consultation N°111-2026-Acquisition de matériel électrique pour système de production et de gestion de l’énergie pour le Centre de Recherche en Numérique de dans le cadre du projet PRC",
+    "dernier_delai": "05/01/2027 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202488",
+    "acheteur_public": "Société Tunisienne des Indsutries de Raffinage",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "ROULEAUX PAPIER",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202485",
+    "acheteur_public": "Agence nationale de la cybersécurité",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Maintenance de la plateforme « HCL Notes » et renouvellement du support éditeur",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202482",
+    "acheteur_public": "Commune de Mateur",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "achat des produit divers pour entretien d'éclairage public",
+    "dernier_delai": "14/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202483",
+    "acheteur_public": "Hôpital Aziza Othmana de Tunis",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "TRAVAUX D’ENTRETIEN ET RECHARGES DES EXTINCTEURS",
+    "dernier_delai": "25/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202454",
+    "acheteur_public": "Compagnie des Transports par Pipe- lines au Sahara",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "MOTEUR SYNCHRNE TRIPHASE MARIN",
+    "dernier_delai": "17/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202484",
+    "acheteur_public": "ولاية منوبة",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اختبارفني شامل (جميع الأقساط) لقاعة الجيدو بوادي الليل في جميع مكوناتها",
+    "dernier_delai": "24/12/2026 17:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202480",
+    "acheteur_public": "Direction régionale de l’équipement Kasserine",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء إمكانيات لوجيستية لفائدة لجنة الاستقصاء والمصالحة بالقصرين",
+    "dernier_delai": "21/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202476",
+    "acheteur_public": "Direction Régionale de l’Equipement, de l’Habitat et de l’Aménagement du Territoire de Nabeul",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "CONTROLE TECHNIQUE DES TRAVAUX DES REHABILITATION D’UN OUVRAGE MULTICELLULAIRE SUR OUED BOUYOUSSEF NORD-EST DE TAZARKA DANS LE CADRE DE REPARATION DES DEGATS D’INONDATIONS DE 19 ET 20 JANVIER 2026 DANS LE GOUVERNORAT DE NABEUL",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202478",
+    "acheteur_public": "Ministère de la Défense Nationale",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "القيام بحملة جيوتقنية لعدد 05 قطعة أرض بثكنات مدنين، سبيطلة، القيروان، العوينة وتاجروين.",
+    "dernier_delai": "14/12/2026 10:01",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202481",
+    "acheteur_public": "Mairie de Tunis",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition d’équipements sportifs au profit des différentes installations sportives pour la 3 fois",
+    "dernier_delai": "16/12/2026 09:45",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202479",
+    "acheteur_public": "ولاية منوبة",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اختبارفني شامل(جميع الأقساط) لدارالشباب طبربة المدينة (المبنى الرئيسي مع السياج الخارجي)",
+    "dernier_delai": "24/12/2026 17:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202477",
+    "acheteur_public": "Gouvernorat de Zaghouan",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "achat radiateurs bain d'huile",
+    "dernier_delai": "21/12/2026 08:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202458",
+    "acheteur_public": "Commune Monastir",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "acquisition des pièces de rechanges pour le matériel roulants",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202474",
+    "acheteur_public": "سجن قبلي",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء مضخم صوت",
+    "dernier_delai": "15/12/2026 09:51",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202448",
+    "acheteur_public": "Commune Teboulbou",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء زي الوقاية لفائدة العملة ببلدية تبلبو قابس",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202473",
+    "acheteur_public": "Hôpital Militaire de Bizerte",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition des agendas pour l'année 2027",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202472",
+    "acheteur_public": "Ministère de la Défense Nationale",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "إقتناء مواد كهربائية لفائدة فو 13",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202471",
+    "acheteur_public": "Hôpital Militaire de Bizerte",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Gestion des déchets d'activités de soin à risque infectieux",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202470",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Tenue de travail pour les agents de sécurité",
+    "dernier_delai": "22/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202469",
+    "acheteur_public": "Hôpital Militaire de Bizerte",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition d'un capteur de rayon",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202467",
+    "acheteur_public": "Commissariat Régional de Développement Agricole de Bizerte",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اختيار مكتب دراسات للقيام باختبار فنّي لمجموعة من مراكز الغابات",
+    "dernier_delai": "29/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202468",
+    "acheteur_public": "Hôpital Militaire de Bizerte",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition des équipements médicals",
+    "dernier_delai": "16/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202464",
+    "acheteur_public": "Hôpital Régional Sadok Mkaddem de Djerba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Matériél pour Service Maternité",
+    "dernier_delai": "16/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202466",
+    "acheteur_public": "Hôpital Sahloul de Sousse",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Achat câble bipolaire pour pace maker",
+    "dernier_delai": "12/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202465",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Lot de quincaillerie et outillage",
+    "dernier_delai": "22/12/2026 09:20",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202463",
+    "acheteur_public": "Hôpital Habib Thameur de Tunis",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Réparation table du macroscopie",
+    "dernier_delai": "18/12/2026 09:41",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202462",
+    "acheteur_public": "ولاية منوبة",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اختبارفني لبعض البنايات بسجن المرناقية (كل أجنحة المركزعدد 02 وكل أجنحة المركزعدد 01 بإستثناء المجمع \"ث\" والأجنحة عدد 01 وعدد04 )",
+    "dernier_delai": "24/12/2026 17:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202461",
+    "acheteur_public": "Commune de Kairouan",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Levé Topographique Complémentaire Du Centre Rural Baten pour la deuxième foix",
+    "dernier_delai": "23/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202460",
+    "acheteur_public": "Commune Kalaa Khasba",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "consultation pour levé topographique de la zone de sidi ahmed salah àla commune de kalaa khasba",
+    "dernier_delai": "08/01/2027 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202456",
+    "acheteur_public": "Office des Terres Domaniales",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "peinture extérieure d'une voiture \"ford Focus\"",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202459",
+    "acheteur_public": "Ecole de la garde nationale de Chebika",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "استشارة اقتناء معدات التصوير لفائدة مدرسة الخرس الوطني بالشبيكة",
+    "dernier_delai": "14/12/2026 07:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202457",
+    "acheteur_public": "Commune Menzel Jemil",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اختيار مهندس مستشار أو مكتب دراسات اختصاص هندسة مدنية وطرقات وشبكات مختلفة لإعداد دراسة فنية ومتابعة مشروع تهيئة ملعب حي ببئر بوجمعة منزل جميل",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202455",
+    "acheteur_public": "Commissariat régional de l’éducation de Béja",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "استشارة عـــــــدد 54/2026 للمرة الثانية اقتناء وتركيز 3 قاعات مسبقة الصنع بالمدرسة الإعدادية خير الدين باشا سيدي إسماعيل - باجة الجنوبية",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202451",
+    "acheteur_public": "المستشفى الجامعي الحببب بورقيبة بمدنين",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "acquisition accessoires pharmaceutiques de kt",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202452",
+    "acheteur_public": "Commune de Menzel Temime",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اشغال ترصيف",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202449",
+    "acheteur_public": "Institut Supérieur de Pêche et d’Aquaculture de Bizerte",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "INVERSEUR DE SOURCE MANUEL",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202450",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Lot de flexible pour ensemble usine",
+    "dernier_delai": "22/12/2026 09:10",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202447",
+    "acheteur_public": "المستشفى الجامعي الحببب بورقيبة بمدنين",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "acquisition fixateur externe monoplan modulaire",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202442",
+    "acheteur_public": "Office de Logements des cadres Actifs du Ministère de l’Intérieur",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Marché cadre des travaux de nettoyage, curage et débouchage du réseau d’assainissement extérieur des eaux usées et pluviales des cités de l’Office des Logements des Cadres Actifs du Ministère de l’Intérieur (O.L.C.A.M.I.) au grand Tunis (2027-2030)",
+    "dernier_delai": "07/01/2027 15:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202443",
+    "acheteur_public": "سجن قبلي",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "اقتناء محرك لغرفة التبريد",
+    "dernier_delai": "16/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202444",
+    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Lot de barre rond et tube mécaniques",
+    "dernier_delai": "22/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202441",
+    "acheteur_public": "Ecole publique de musique et de danse bizerte",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition de matériel de gestion bureautique",
+    "dernier_delai": "12/12/2026 13:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202440",
+    "acheteur_public": "Ecole publique de musique et de danse bizerte",
+    "date_publication": "09/12/2026",
+    "objet_consultation": "Acquisition d’équipements et de mobilier administratifs",
+    "dernier_delai": "12/12/2026 13:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202439",
+    "acheteur_public": "Ecole de la garde nationale de Chebika",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "استشارة اقتناء معدات تصويرلفائدة مدرسة الحرس الوطني بالشبيكة",
+    "dernier_delai": "14/12/2026 07:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202438",
+    "acheteur_public": "Office des Tunisiens à l’Etranger",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "استشارة خاصة ببرنامج التكوين لفائدة أعوان وإطارات ديوان التونسيين بالخارج",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202437",
+    "acheteur_public": "Conseil National des Régions et des Districts",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "اقتناء لباس الشغل لفائدة عملة المجلس الوطني للجهات والأقاليم",
+    "dernier_delai": "14/12/2026 14:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202436",
+    "acheteur_public": "Gouvernorat de Kairouan",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "contrôle technique pour le projet d'aménagement de la salle de sport Al-jinen",
+    "dernier_delai": "28/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202435",
+    "acheteur_public": "Office des oeuvres universitaires pour le Nord",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Travaux d’aménagement et de réfection du revêtement de la cour du Foyer Universitaire d’El Mourouj",
+    "dernier_delai": "25/01/2027 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202434",
+    "acheteur_public": "Gouvernorat de Jendouba",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "اقتناء سخانات المياه الكهربائية لفائدة إدارة الولاية خلال السنة المالية 2026 للمرة الثانية",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202433",
+    "acheteur_public": "Conseil Régional De Bizerte",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition de climatiseurs au profit du district de la Garde nationale de Bizerte",
+    "dernier_delai": "16/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202432",
+    "acheteur_public": "Commissariat régionale de la jeunesse et des sports de Mahdia",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إستشارة نقل الجمعيات الرياضية المدرسية داخل ولاية المهدية و خارجها لسنة 2027",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202431",
+    "acheteur_public": "Ministère des Affaires Religieuses",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Achat de boîtiers de maintenance pour imprimante",
+    "dernier_delai": "15/12/2026 12:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202430",
+    "acheteur_public": "Hôpital Régional de Nefta",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "اقتـــناء حاجيات المستشفى الجهوي بنفطة من قطع غيار السيارات لسنة 2026.",
+    "dernier_delai": "16/12/2026 08:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202425",
+    "acheteur_public": "Commune de Msaken",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "acquisition des équipements d'éclairage public",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202427",
+    "acheteur_public": "Gouvernorat de Kairouan",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "تزويد المدرسة الوطنية للتكوين المستمر للحرس الوطني بالشبيكة بأثاث لفائدة المطعم",
+    "dernier_delai": "28/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202426",
+    "acheteur_public": "Commune Monastir",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "travaux de fourniture et d'installation d'une borne de recharge pour véhicules électriques",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202428",
+    "acheteur_public": "Ministère de l’Equipement, l’habitat et l’aménagement du territoire",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "piece de rechange pour voitures administratifs",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202424",
+    "acheteur_public": "Compagnie des Phosphates de Gafsa",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "تبليط نقطة الرش بمنجم كاف الدور الشرقي",
+    "dernier_delai": "26/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202422",
+    "acheteur_public": "Gouvernorat de Kairouan",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "اقتناء عدد 5 الات نسخ لفائدة مقر الولاية والمعتمديات",
+    "dernier_delai": "29/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202423",
+    "acheteur_public": "Centre National de Formation et De Préparation de L’Elite Sportif De Kelibia",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Consultation achat et installation des télévisons pour le centre",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202421",
+    "acheteur_public": "Commune d’El-Oueslatia",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition de fournitures de bureau pour l'année 2027",
+    "dernier_delai": "22/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202420",
+    "acheteur_public": "Commissariat Régional au Développement Agricole de Zaghouan",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition des pièces de rechange pour motocycle (Peugeot 103)",
+    "dernier_delai": "16/12/2026 17:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202419",
+    "acheteur_public": "Faculté de Médecine de Monastir",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition de matériel électrique",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202418",
+    "acheteur_public": "Commissariat régional de l’éducation de Kairouan",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "TRAVAUX DE DEMOLITION ET CONSREUCTION D'UNE CLOTURE A L'ECOLE PREPARATOIRE BOUHAJLA CENTRE -BOUHAJLA",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202394",
+    "acheteur_public": "Commune d’Oum Laraies",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إعداد داسات الفنية ومتابعة تنفيذ أشغال مشروع التنوير العمومي",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202417",
+    "acheteur_public": "Commissariat régional des affaires de la femme et de la famille à monastir",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "نفقات التغذية لفائدة مركب الطفولة الساحلين",
+    "dernier_delai": "28/12/2026 08:35",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202416",
+    "acheteur_public": "Groupe Chimique Tunisien",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Assurance du patrimoine du Groupe Chimique Tunisien contre Tous Dommages Sauf pour une (01) année",
+    "dernier_delai": "18/12/2026 08:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202415",
+    "acheteur_public": "Restaurant Universitaire Aghalba kairouan",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "رفع الفضلات المتأتية من نشاط المؤسسة",
+    "dernier_delai": "18/12/2026 15:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202319",
+    "acheteur_public": "Commune de Jendouba",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition des filtres et pièces de rechange",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202414",
+    "acheteur_public": "Commissariat régional de l’éducation de Jendouba",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "démolition et construction des clotures aux établissements scolaires",
+    "dernier_delai": "17/12/2026 14:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202413",
+    "acheteur_public": "Société de Transport du Sahel",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "ACHAT FILTRES POUR BUS TAB 258",
+    "dernier_delai": "14/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202412",
+    "acheteur_public": "Centre National de Formation et De Préparation de L’Elite Sportif De Kelibia",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "consultation : achat des matériels de nettoyage pour le centre",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202411",
+    "acheteur_public": "Institut Supérieur d’Informatique d’El Manar",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Équipements de protection et de sécurité au travail",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202410",
+    "acheteur_public": "Commune de Djerba Ajim",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Fourniture et transport des consommables informatique au siège de la commune Djerba Ajim",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202408",
+    "acheteur_public": "Commune de Sidi Heni",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إقتناء إطارات مطاطية لسنة 2026",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202409",
+    "acheteur_public": "Conseil regional de ben arous",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "القيام بانجاز أمثلة الرفع الهندسي لمبنى مقر منطقة الأمن الوطني بمقرين",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202407",
+    "acheteur_public": "Société Régionale de Transport Gouvernorat du Kef",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "ACQUISITION PR AUDI A 4",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202405",
+    "acheteur_public": "Commissariat régional de la femme, de la famille et de l’enfance et des personnes âgées de Sousse",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "ACHAT PRODUIT D'ANIMATION 2026",
+    "dernier_delai": "15/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202406",
+    "acheteur_public": "Société Régionale de Transport Gouvernorat du Kef",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition PR VOITURE LEGERE",
+    "dernier_delai": "10/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202404",
+    "acheteur_public": "Conseil regional de ben arous",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "القيام بمسح طوبوغرافي للأرض المخصصة لمقر منطقة الأمن الوطني بمقرين",
+    "dernier_delai": "23/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202403",
+    "acheteur_public": "Gouvernorat Nabeul",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إستشارة حول إقتناء عدد 02 قطع لآلات ناسخة",
+    "dernier_delai": "11/12/2026 16:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202401",
+    "acheteur_public": "Ministère de la Défense Nationale",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "أشغال تهيئة ورشة صيانة المعدات (محطة الغسل والتشحيم) بالقاعدة العسكرية بسبيطلة.",
+    "dernier_delai": "17/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202402",
+    "acheteur_public": "Ministère des Affaires de la Femme et de la Famille",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition de produits d'entretien et d'articles sanitaires",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202392",
+    "acheteur_public": "Instance Supérieure Indépendante pour les Élections",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Choix d’un bureau de contrôle technique pour le projet de réaménagement du siège de l’ISIE situé à l’Avenue Beb Bnet la Kassba",
+    "dernier_delai": "22/12/2026 15:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202383",
+    "acheteur_public": "Société Régionale de Transport Gouvernorat du Kef",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "طباعة كنشات تذاكر لسنة 2027",
+    "dernier_delai": "11/12/2026 12:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202393",
+    "acheteur_public": "Faculté des Sciences de Monastir",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "consommable informatique",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202382",
+    "acheteur_public": "Conseil régional du gouvernorat du Kef",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "القيام بالرفع الطوبوغرافي لمشروع بناء مصحة قوات الامن الداخلي بالكاف",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202381",
+    "acheteur_public": "Institut Superieur de Gestion de Bizerte",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "استشارة عدد 08-2026 اقتناء معدات إعلامية",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202373",
+    "acheteur_public": "Ministère de la Défense Nationale",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "القيام بأشغال تهيئة قاعات المنام بنادي ضباط الصف بسبيطلة.",
+    "dernier_delai": "17/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202374",
+    "acheteur_public": "Ecole Nationale d’Ingénieurs de Sousse",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Matériels Informatiques",
+    "dernier_delai": "11/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202372",
+    "acheteur_public": "Commune rakhmet",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Fourniture des panneaux de signalisation et d’indication",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202370",
+    "acheteur_public": "Commissariat régional de l’éducation de Kairouan",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "DEMOLITION DES SALLES DE CLASSE ET DEMOLITION ET CONSTRUCTION DE CLOTURE A L'ECOLE PRIMAIRE HENCHIR BICHI KAIROUAN SUD",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202371",
+    "acheteur_public": "Agence Nationale de la Protection de l’Environnement",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Fourniture, l'installation et la mise en service d'un système de géolocalisation par GPS/GPRS pour le parc automobile de l'ANPE",
+    "dernier_delai": "28/12/2026 10:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202369",
+    "acheteur_public": "Prison civile de Nadhour",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إقتناء dégrissante",
+    "dernier_delai": "14/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202362",
+    "acheteur_public": "Présidence de la République",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "أشغال تهيئة بمأوى الدرجات النارية بقمرت",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202363",
+    "acheteur_public": "Société Régionale de Transport Gouvernorat de Bizerte",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition et impression cartes PVC",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202358",
+    "acheteur_public": "Office des Terres Domaniales",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Fourniture et pose de cinq (05) radiateurs de chauffage électrique muraux 1500 w",
+    "dernier_delai": "10/12/2026 15:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202361",
+    "acheteur_public": "Compagnie des Phosphates de Gafsa",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "اشغال تركيز ماوي للسيارات بعدة مواقع بالشركة ،مبنى البرج ، ادارة الصيانة والعتاد ، الدائرة الايدارية و بوحدة مغاسل المتلوي",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202355",
+    "acheteur_public": "Prison de Belli",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "acquisition de matelas à air anti-escarres avec compresseur",
+    "dernier_delai": "22/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202354",
+    "acheteur_public": "Ecole caporaux kondar",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "acquisition engrais et semences",
+    "dernier_delai": "17/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202352",
+    "acheteur_public": "Commune Balta -Bouaouene",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition de pièces de rechange pour le matériel de propreté de la municipalité de Balta Bouaouane 2eme fois",
+    "dernier_delai": "11/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202353",
+    "acheteur_public": "Direction regionale de sante public de sidi bouzid",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "TRAVAUX D'AMENAGEMENT UNITE SMUR DANS HC JILMA",
+    "dernier_delai": "17/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202351",
+    "acheteur_public": "Ministère de la Culture",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Achat Fourniture pour Ascenseur électrique de type SIGMA LG",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202350",
+    "acheteur_public": "Prison civile de Nadhour",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إقتناء الدجاج روتي والمرطبات لفائدة نقاط البيع",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202349",
+    "acheteur_public": "Institut Supérieur de Pêche et d’Aquaculture de Bizerte",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "مواد تنظيف",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202348",
+    "acheteur_public": "Commune de Bouarada",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إقتناء وتركيز وتجهيز منظومة مراقبة بالفيديو بواسطة الكاميرات بالقاعة الرياضية بالمركب الرياضي ببوعرادة",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202347",
+    "acheteur_public": "Direction régionale de la justice Gabés",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إستشارة عدد 61-2026 متعلقة بصيانة وتعهد قوارير الإطفاء بالإدارة الجهوية للعدل بقابس والمحاكم الراجعة لها بالنظر",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202339",
+    "acheteur_public": "Commune de Kalaa Kébira",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "اقتناء تجهيزات اعلامية",
+    "dernier_delai": "14/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202333",
+    "acheteur_public": "Présidence de la République",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "أشغال تهيئة قاعة العمليات بقرطاج",
+    "dernier_delai": "17/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202338",
+    "acheteur_public": "Direction régionale de la justice Gabés",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إستشارة عدد 60-2026 متعلقة بإقتناء وتركيز لافتات إرشادية لفائدة الإدارة الجهوية للعدل بقابس والمحاكم الراجعة لها بالنظر",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202328",
+    "acheteur_public": "Compagnie des Phosphates de Gafsa",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "بمغاسل ام العرائس L14 انجاز منظومة تصريف المياه الصناعية الراكدة تحت القواعد الاسمنتية لحاويات التغذية 0.10 و الناقل المطاطي",
+    "dernier_delai": "24/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202337",
+    "acheteur_public": "Hôpital Mongi Slim à la Marsa",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "ARTICLES DE CATHE",
+    "dernier_delai": "11/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202336",
+    "acheteur_public": "Commissariat régional de l’éducation d’el Kef",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "rénovation du système de production d’eau chaude sanitaires eu dortoir et cuisine lycée tajerouine",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202335",
+    "acheteur_public": "Institut Supérieur de Gestion Industrielle de Sfax",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "AQUISITION DE VIDEO PROJECTEUR AU PROFIT DE L’INSTITUT SUPERIEUR DE GESTION INDUSTRIELLE DE SFAX",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202334",
+    "acheteur_public": "Ecole Technique de l’armée de terre",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "fenetre alumminium",
+    "dernier_delai": "10/12/2026 09:50",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202331",
+    "acheteur_public": "Hôpital La Rabta de Tunis",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "la réalisation d'une mission d'expertise du bloc opératoire du service d'urologie à CHU LA RABTA",
+    "dernier_delai": "16/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202332",
+    "acheteur_public": "Commissariat régional de l’éducation d’el Kef",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "amenagement et entretien de batiments administratifs au commissariat regional de l'education du kef",
+    "dernier_delai": "16/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202329",
+    "acheteur_public": "Institut Supérieur de Gestion Industrielle de Sfax",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "AQUISITION DE VIDEO PROJECTEUR AU PROFIT DE L’INSTITUT SUPERIEUR DE GESTION INDUSTRIELLE DE SFAX",
+    "dernier_delai": "15/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202330",
+    "acheteur_public": "Commissariat Régional au Développement Agricole de Médenine",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إقتناء أجهزة تحديد الموقع الجغرافي",
+    "dernier_delai": "28/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202326",
+    "acheteur_public": "Faculté des Sciences Humaines et Sociales de Tunis",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Achat de cristaux",
+    "dernier_delai": "18/12/2026 12:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202327",
+    "acheteur_public": "Ecole Technique de l’armée de terre",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "مواد بناء",
+    "dernier_delai": "10/12/2026 11:10",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202325",
+    "acheteur_public": "Commune Ettadhamen",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "تاهيل سقف قاعة 2 مارس بالتضامن",
+    "dernier_delai": "29/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202324",
+    "acheteur_public": "Hopital regional de jendouba",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition de 20 Batteries pour pousse seringue 3A",
+    "dernier_delai": "25/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202323",
+    "acheteur_public": "Commune Ettadhamen",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "تهيئة ساحة منجي سليم بالتضامن",
+    "dernier_delai": "28/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202321",
+    "acheteur_public": "Agence Tunisienne de la Formation Professionnelle",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "choix d’une entreprise bâtiment pour la réalisation des travaux d’aménagement et maintenance de Centre d’excellence aux Métiers de l’aéronautique CEMA Mghira de la spécialité B0 catégorie 1 au minimum",
+    "dernier_delai": "21/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202322",
+    "acheteur_public": "Commissariat regionale de la jeunesse et des sports sousse",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Cartouches d'encre",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202320",
+    "acheteur_public": "Hôpital Mahmoud El Matri de l’Ariana",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "TRAVAUX DE DEBOUCHAGE ET CURAGE DE RESEAUX DES EAUX USEE",
+    "dernier_delai": "11/12/2026 10:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202318",
+    "acheteur_public": "Commune Ettadhamen",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "صيانة واقتناء قطع غيار للمعدات",
+    "dernier_delai": "14/12/2026 10:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202317",
+    "acheteur_public": "Société Tunisienne des Indsutries de Raffinage",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Travaux de Décalorifugeage et Recalorifugeage des Lignes et Equipements des Unités.",
+    "dernier_delai": "22/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202316",
+    "acheteur_public": "Centre de Maternité et de Néonatalogie",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition dispositifs médicaux.",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202315",
+    "acheteur_public": "Institut Superieur de Gestion de Bizerte",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "استشارة عدد 07-2026 اقتناء وتركيب وتشغيل أجهزة تلفاز",
+    "dernier_delai": "14/12/2026 10:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202314",
+    "acheteur_public": "Commisariat régional de l’éducation de Sfax 1",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إقتناء و تركيب قطع غيار لتجهيزات المطابخ",
+    "dernier_delai": "07/01/2027 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202313",
+    "acheteur_public": "Commune de Goubellat",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "عدد 19/2026 (للمرة الثانية) \"اقتناء خراطيش لمقاومة الحيوانات السائبة \"",
+    "dernier_delai": "11/12/2026 09:30",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202312",
+    "acheteur_public": "Hôpital Sahloul de Sousse",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition Mobiliers d'hébergement 2026",
+    "dernier_delai": "19/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202311",
+    "acheteur_public": "Faculté de Droit de Sfax",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "achat de tenues de sécurité",
+    "dernier_delai": "18/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202310",
+    "acheteur_public": "Commune de Goubellat",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "إعلان عن استشارة عدد 20 / 2026 تتعلق بإقتناء وتركيزكاميرات مراقبة بالفيديو بالطاقة الشمسية لسنة 2026",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202309",
+    "acheteur_public": "Commissariat Régional au Développement Agricole de Sousse",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "ابرام اتفاقية للقيام بتحاليل عينات من المياه المستعملة المعالجة و المستغلة في الاغراض الفلاحية بالمناطق السقوية العمومية بزاوية سوسة و مساكن والمنطقة السقوية الوقتية بالقصيبة و الثريات",
+    "dernier_delai": "28/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202308",
+    "acheteur_public": "Commissariat régional de l’éducation de Nabeul",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "اقتناء وتركيز كاميرات بمعهد قرمبالية - برنامج 2026",
+    "dernier_delai": "14/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202307",
+    "acheteur_public": "Institut Supérieur des Sciences Appliquées et de Technologie de Sousse",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Acquisition d’une prestation d’audit sécuritaire du portail dynamique de l’ISSAT de Sousse",
+    "dernier_delai": "16/12/2026 11:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202302",
+    "acheteur_public": "Commune de Msaken",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Consommables informatiques",
+    "dernier_delai": "14/12/2026 09:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202306",
+    "acheteur_public": "Ecole Nationale Supérieure d’Ingénieurs de Tunis",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "peinture et rideaux",
+    "dernier_delai": "30/12/2026 15:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261202305",
+    "acheteur_public": "Hôpital Sahloul de Sousse",
+    "date_publication": "08/12/2026",
+    "objet_consultation": "Achat Sel industriel gros",
+    "dernier_delai": "12/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
     "numero_consultation": "S20261202304",
     "acheteur_public": "Direction Régionale de l’Equipement, de l’Habitat et de l’Aménagement du Territoire de Zaghouan",
     "date_publication": "08/12/2026",
@@ -141,14 +2437,6 @@
     "date_publication": "08/12/2026",
     "objet_consultation": "إسداء خدمات التعهد والعناية بالمساحة الخضراء بالمركز الوطني لزرع النخاع العظمي",
     "dernier_delai": "22/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261202289",
-    "acheteur_public": "Hôpital Mahmoud El Matri de l’Ariana",
-    "date_publication": "08/12/2026",
-    "objet_consultation": "TRAVAUX DE DEBOUCHAGE ET CURAGE DE RESEAUX DES EAUX USEES",
-    "dernier_delai": "08/12/2026 14:01",
     "categorie": "shopping_mall"
   },
   {
@@ -480,14 +2768,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201621",
-    "acheteur_public": "Hôpital Habib Thameur de Tunis",
-    "date_publication": "08/12/2026",
-    "objet_consultation": "ACQUISITION TONOMETRE POUR LA LAMPE A FENTE",
-    "dernier_delai": "09/12/2026 10:05",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261202243",
     "acheteur_public": "Institut National de Neurologie Tunis",
     "date_publication": "08/12/2026",
@@ -789,14 +3069,6 @@
     "date_publication": "08/12/2026",
     "objet_consultation": "Ecran digital de l'hopital 2026",
     "dernier_delai": "12/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261202194",
-    "acheteur_public": "Hôpital Charles Nicolle de Tunis",
-    "date_publication": "08/12/2026",
-    "objet_consultation": "Travaux DE REAMENAGEMENT ET DE REONOVATION Sanitaire l'HCN",
-    "dernier_delai": "18/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -1112,14 +3384,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261202108",
-    "acheteur_public": "Société Régionale de Transport Gouvernorat du Kef",
-    "date_publication": "07/12/2026",
-    "objet_consultation": "Acquisition PR OC500",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261202103",
     "acheteur_public": "Commissariat régional de l’éducation de Médnine",
     "date_publication": "07/12/2026",
@@ -1261,14 +3525,6 @@
     "date_publication": "07/12/2026",
     "objet_consultation": "اقتناء أثاث مكتبي",
     "dernier_delai": "07/01/2027 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261202076",
-    "acheteur_public": "Agence Nationale de Certification Electronique",
-    "date_publication": "07/12/2026",
-    "objet_consultation": "La fourniture de service de location d’une baie de stockage dans le siège de l’ANCE",
-    "dernier_delai": "08/12/2026 15:00",
     "categorie": "shopping_mall"
   },
   {
@@ -1600,14 +3856,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201993",
-    "acheteur_public": "Société Tunisienne de Sidérurgie ELFOULADH",
-    "date_publication": "07/12/2026",
-    "objet_consultation": "Location (200 heures) d'une pelle à aimant et/ou grappin à la demande pour les travaux de service ferraille",
-    "dernier_delai": "11/12/2026 09:55",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201992",
     "acheteur_public": "Institut Pasteur de Tunis",
     "date_publication": "07/12/2026",
@@ -1896,14 +4144,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201804",
-    "acheteur_public": "Institut des Hautes Etudes Commerciales de Carthage",
-    "date_publication": "07/12/2026",
-    "objet_consultation": "Acquisition de boîtes de rangement pour le dépôt temporaire des téléphones portables",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201803",
     "acheteur_public": "Commune de Gremda",
     "date_publication": "07/12/2026",
@@ -1997,14 +4237,6 @@
     "date_publication": "07/12/2026",
     "objet_consultation": "Fourniture et la pose d'une structure métallique pour la façade d’entrée du C.N.P.V",
     "dernier_delai": "14/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261201779",
-    "acheteur_public": "Commune de Hammam Sousse",
-    "date_publication": "07/12/2026",
-    "objet_consultation": "Corde de 5mm blanche en nylon إقتناء مواد صحية",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -2272,14 +4504,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201727",
-    "acheteur_public": "Société Régionale de Transport Gouvernorat du Kef",
-    "date_publication": "07/12/2026",
-    "objet_consultation": "Acquisition PR ( TECTOR-CURSOR)",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201725",
     "acheteur_public": "Assemblée des représentants du peuple",
     "date_publication": "07/12/2026",
@@ -2368,27 +4592,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201717",
-    "acheteur_public": "Hopital Régional de Moknine",
-    "date_publication": "07/12/2026",
-    "objet_consultation": "Consultation de réparation de Voiture N°20 133 622 Marque: KANGO",
-    "dernier_delai": "16/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261201718",
-    "acheteur_public": "Prison Sawef",
-    "date_publication": "07/12/2026",
-    "objet_consultation": "اقتناء مواد حديدية",
-    "dernier_delai": "14/12/2026 08:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201716",
     "acheteur_public": "Office de l’Aviation Civile et des Aéroports",
     "date_publication": "07/12/2026",
     "objet_consultation": "ACQUISITION DE BATTERIES POUR AUTOLAVEUSES (180-2026)",
-    "dernier_delai": "10/12/2026 10:00",
+    "dernier_delai": "15/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -2469,14 +4677,6 @@
     "date_publication": "07/12/2026",
     "objet_consultation": "FOURNITURE PHENOL (VOLUME DE 1 LITRE)",
     "dernier_delai": "14/12/2026 08:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261201708",
-    "acheteur_public": "Hôpital Mongi Slim à la Marsa",
-    "date_publication": "07/12/2026",
-    "objet_consultation": "IMPRIMANTES CODE A BARRE",
-    "dernier_delai": "09/12/2026 12:00",
     "categorie": "shopping_mall"
   },
   {
@@ -2856,14 +5056,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201648",
-    "acheteur_public": "Hôpital Charles Nicolle de Tunis",
-    "date_publication": "05/12/2026",
-    "objet_consultation": "Acquisition des GANTS STERILES CHIRURGICAL EN LATEX",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201647",
     "acheteur_public": "Hôpital de Circonscription de Hammamet",
     "date_publication": "05/12/2026",
@@ -3024,14 +5216,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201624",
-    "acheteur_public": "Hôpital de Circonscription Makther",
-    "date_publication": "05/12/2026",
-    "objet_consultation": "Achat d'un brancard mobile pour ambulance",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201623",
     "acheteur_public": "Hôpital Habib Thameur de Tunis",
     "date_publication": "05/12/2026",
@@ -3189,14 +5373,6 @@
     "date_publication": "04/12/2026",
     "objet_consultation": "سجن السرس استشارة اقتناء مواد صحية و كهربائية",
     "dernier_delai": "10/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261201602",
-    "acheteur_public": "Commissariat regional de la jeunesse et des sports de kairouan",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Acquisition de matériel de quincaillerie",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -3528,14 +5704,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201558",
-    "acheteur_public": "Commissariat régional de l’éducation de Mannouba",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "استشارة عدد 65/2026 تزويد المندوبية الجهوية للتربية بمنوبة بمعدات الإعلامية",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201560",
     "acheteur_public": "Conseil regional de ben arous",
     "date_publication": "04/12/2026",
@@ -3568,14 +5736,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201554",
-    "acheteur_public": "Prison civile Mornaguia",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Tondeuse à gazon Réf : AR 53 TK",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201551",
     "acheteur_public": "Commune d’El Ain",
     "date_publication": "04/12/2026",
@@ -3604,7 +5764,7 @@
     "acheteur_public": "Office de l’Aviation Civile et des Aéroports",
     "date_publication": "04/12/2026",
     "objet_consultation": "ACQUISITION D’ARTICLES ELECTROMENAGERS (179-2026)",
-    "dernier_delai": "10/12/2026 10:00",
+    "dernier_delai": "14/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -3688,14 +5848,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201532",
-    "acheteur_public": "Prison sers",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "معدات فلاحية للأرانب",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201528",
     "acheteur_public": "Gouvernorat Kasserine",
     "date_publication": "04/12/2026",
@@ -3736,14 +5888,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201523",
-    "acheteur_public": "Hopital Régional Mahress",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "FILTRE LAVABO CHIRURGICAL",
-    "dernier_delai": "09/12/2026 12:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201521",
     "acheteur_public": "Société Nationale Immobilière de Tunisie du Centre",
     "date_publication": "04/12/2026",
@@ -3772,7 +5916,7 @@
     "acheteur_public": "Office de l’Aviation Civile et des Aéroports",
     "date_publication": "04/12/2026",
     "objet_consultation": "ACQUISITION DE PANNEAUX DE CONSIGNES DE SECURITE (177-2026)",
-    "dernier_delai": "10/12/2026 10:10",
+    "dernier_delai": "15/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -3848,14 +5992,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201506",
-    "acheteur_public": "Institut Supérieur d’Informatique et des techniques  de Communication de Hammam Sousse",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "meubles pour l'administration",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201505",
     "acheteur_public": "Ministère de l’Enseignement Supérieur et de la Recherche Scientifique",
     "date_publication": "04/12/2026",
@@ -3928,27 +6064,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201494",
-    "acheteur_public": "Ministère de l’Equipement, l’habitat et l’aménagement du territoire",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Achat des pièces de rechange pour la voiture administrative de la DGBC n° 13-127500 ministère de l'équipment et de l'habitat",
-    "dernier_delai": "08/12/2026 13:55",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201493",
     "acheteur_public": "Institut Supérieur d’Informatique et des techniques  de Communication de Hammam Sousse",
     "date_publication": "04/12/2026",
     "objet_consultation": "réparation et entretien portes et fenêtres en aluminium",
     "dernier_delai": "10/12/2026 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261201492",
-    "acheteur_public": "Commune Amiret El Fhoul",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "ACHAT RADIATEUR",
-    "dernier_delai": "09/12/2026 11:00",
     "categorie": "shopping_mall"
   },
   {
@@ -3965,14 +6085,6 @@
     "date_publication": "04/12/2026",
     "objet_consultation": "إقتناء مستلزمات مكتبية",
     "dernier_delai": "11/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261201489",
-    "acheteur_public": "Commune Amiret El Fhoul",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "إقتناء عدد 02 عجلات",
-    "dernier_delai": "09/12/2026 11:00",
     "categorie": "shopping_mall"
   },
   {
@@ -4013,14 +6125,6 @@
     "date_publication": "04/12/2026",
     "objet_consultation": "fourniture, livraison et mise en service de 02 systeme vacothérapie",
     "dernier_delai": "16/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261201482",
-    "acheteur_public": "Hôpital Charles Nicolle de Tunis",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "ACQUISITION DES SACHETS D’ARCHIVAGE DES PIECES ANATOMIQUES",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -4192,14 +6296,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201437",
-    "acheteur_public": "direction régionale de la sante de manouba",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Acquisition cartouche",
-    "dernier_delai": "09/12/2026 11:30",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201436",
     "acheteur_public": "Musée National d’art Moderne et Contemporain",
     "date_publication": "04/12/2026",
@@ -4221,14 +6317,6 @@
     "date_publication": "04/12/2026",
     "objet_consultation": "أشغال اقتناء وتركيب مأوى سيارات بمقر منطقة الحرس البحري",
     "dernier_delai": "14/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261201430",
-    "acheteur_public": "Institut Pasteur de Tunis",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Fourniture et pose filtre a charbon actif hotte chimique pour l'institut pasteur de Tunis",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -4520,14 +6608,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201058",
-    "acheteur_public": "Institut Pasteur de Tunis",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "fournitures des lampes pour microscopie pour l'institut pasteur de Tunis",
-    "dernier_delai": "08/12/2026 14:35",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201056",
     "acheteur_public": "Mairie de Tunis",
     "date_publication": "04/12/2026",
@@ -4560,14 +6640,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201051",
-    "acheteur_public": "Ecole des Officiers Mariniers (EOM)",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "materiel de sport",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201052",
     "acheteur_public": "Commune tazoghran boukrim zaouiet magueiz",
     "date_publication": "04/12/2026",
@@ -4576,19 +6648,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201050",
-    "acheteur_public": "Institut Pasteur de Tunis",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "ACQUISITION DES POSTES TÉLÉPHONIQUE POUR L'INSTITUT PASTEUR DE TUNIS",
-    "dernier_delai": "08/12/2026 14:30",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261201045",
     "acheteur_public": "Office de la Marine Marchande et des Ports",
     "date_publication": "04/12/2026",
     "objet_consultation": "CONSULTATION ACQUISITION ET LIVRAISON D'ARMOIRES MURALES DE PREMIERS SECOURS AU PROFIT DE LA DIRECTION DU PORT DE LA GOULETTE",
-    "dernier_delai": "09/12/2026 10:00",
+    "dernier_delai": "11/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -4832,14 +6896,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261201000",
-    "acheteur_public": "Commissariat Régional au Développement Agricole de Gabès",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Acquisition des pointeuses",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200999",
     "acheteur_public": "Hôpital Universitaire Med Taher Maamouri de Nabeul",
     "date_publication": "04/12/2026",
@@ -4893,14 +6949,6 @@
     "date_publication": "04/12/2026",
     "objet_consultation": "Fourniture d'un enregistreur pour la salle contrôle de Centrale A et B Etape A pour GROUPEMENT PRODUCTION RADES",
     "dernier_delai": "06/01/2027 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200889",
-    "acheteur_public": "Hôpital Régional de Ben Arous",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Acquisition matériels informatiques",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -4984,22 +7032,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200981",
-    "acheteur_public": "Commissariat régional de l’éducation de Sousse",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Acquisition pièce de rechange Caddy",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200979",
-    "acheteur_public": "Commissariat régional de l’éducation de Sousse",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Acquisition pièce de rechange bipper",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200978",
     "acheteur_public": "Faculté des Sciences de Monastir",
     "date_publication": "04/12/2026",
@@ -5013,14 +7045,6 @@
     "date_publication": "04/12/2026",
     "objet_consultation": "اقتناء لوحات بيانية و طوابع ادارية لفائدة البلدية",
     "dernier_delai": "18/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200976",
-    "acheteur_public": "Commissariat régional de l’éducation de Sousse",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Acquisition pièce de rechange Partner",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -5053,14 +7077,6 @@
     "date_publication": "04/12/2026",
     "objet_consultation": "استشارة دراسة إعداد مثال التهيئة العمرانية لمنطقة السعادي وبليانة من بلدية العامرة للمرة الثانية",
     "dernier_delai": "04/01/2027 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200971",
-    "acheteur_public": "Institut Mohamed Kassab d’Orthopédie à Ksar Saïd",
-    "date_publication": "04/12/2026",
-    "objet_consultation": "Travaux d’installation d’une dalle antistatique des deux salles d’opération du bloc opératoire «C» et la réparation et de remise en état d’une partie des locaux annexes à l’Institut Mohamed Kassab",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -5133,14 +7149,6 @@
     "date_publication": "03/12/2026",
     "objet_consultation": "أشغــال هدم وإعادة بناء سياج للمكتبة العمومية بوذرف",
     "dernier_delai": "16/12/2026 08:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200900",
-    "acheteur_public": "بلدية المنيهلة",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "Achat de pièces de rechange pour un véhicule de type Peugeot 404, immatriculé 02-219933, pour la deuxième fois.",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -5248,14 +7256,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200939",
-    "acheteur_public": "Commune de Jendouba",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "achat fourniture et pose Pointeuse à empreintes digitales",
-    "dernier_delai": "09/12/2026 10:30",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200938",
     "acheteur_public": "Prison rabta",
     "date_publication": "03/12/2026",
@@ -5269,14 +7269,6 @@
     "date_publication": "03/12/2026",
     "objet_consultation": "Acquisition de serveur X86_64 en rack",
     "dernier_delai": "16/12/2026 10:04",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200933",
-    "acheteur_public": "Commune de Jendouba",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "achat des materiel bureautique",
-    "dernier_delai": "09/12/2026 10:30",
     "categorie": "shopping_mall"
   },
   {
@@ -5309,14 +7301,6 @@
     "date_publication": "03/12/2026",
     "objet_consultation": "اقتناء معدات مختلفة لإصلاح الهواتف الجوالة في اطار بعث مشاريع التمكين الاقتصادي",
     "dernier_delai": "10/12/2026 12:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200925",
-    "acheteur_public": "Ecole de l’aviation de Borj El Amri",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "Scanner à plat avec chargeur de document",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -5392,14 +7376,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200912",
-    "acheteur_public": "Prison Gafsa",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "إقتناء groupe Éléctropompes لبئر عميقة puissance 26 kw",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200913",
     "acheteur_public": "Télévision Tunisienne",
     "date_publication": "03/12/2026",
@@ -5448,14 +7424,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200906",
-    "acheteur_public": "direction régionale de la sante de manouba",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "fourniture de bureau",
-    "dernier_delai": "09/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200903",
     "acheteur_public": "Ministère de la Défense Nationale",
     "date_publication": "03/12/2026",
@@ -5485,14 +7453,6 @@
     "date_publication": "03/12/2026",
     "objet_consultation": "تأمين البناءات الإدارية التابعة للبلدية.",
     "dernier_delai": "15/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200899",
-    "acheteur_public": "direction régionale de la sante de manouba",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "acquisition produit de nettoyage",
-    "dernier_delai": "09/12/2026 10:30",
     "categorie": "shopping_mall"
   },
   {
@@ -5533,14 +7493,6 @@
     "date_publication": "03/12/2026",
     "objet_consultation": "Consultation pour acquisition de fourniture de bureau",
     "dernier_delai": "14/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200893",
-    "acheteur_public": "direction régionale de la sante de manouba",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "acquisition produit sanitaire",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -5672,14 +7624,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200835",
-    "acheteur_public": "Hôpital Habib Thameur de Tunis",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "ACQUISITION FILTRE A EAU",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200834",
     "acheteur_public": "Commissariat régional de la femme, de la famille et de l’enfance et des personnes âgées de Sousse",
     "date_publication": "03/12/2026",
@@ -5728,14 +7672,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200828",
-    "acheteur_public": "Prison sers",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "الة تصوير رقمية",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200826",
     "acheteur_public": "سجن سليانة",
     "date_publication": "03/12/2026",
@@ -5757,14 +7693,6 @@
     "date_publication": "03/12/2026",
     "objet_consultation": "consultation 28/2026 acquisition fournitures informatiques et de bureau",
     "dernier_delai": "14/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200814",
-    "acheteur_public": "Prison sers",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "جهاز هاتف و معدات اخرى",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -5816,27 +7744,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200812",
-    "acheteur_public": "Prison civile Mornaguia",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "Acquisition de housses de bonne qualité pour tentes pyramidales, dimensions 5 m × 5 m",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200808",
     "acheteur_public": "Hôpital Régional DE KHEIREDDINE",
     "date_publication": "03/12/2026",
     "objet_consultation": "Travaux des menuiserie en alluminuim",
     "dernier_delai": "10/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200804",
-    "acheteur_public": "Hôpital Charles Nicolle de Tunis",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "mobilier de bureau",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -5880,14 +7792,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200798",
-    "acheteur_public": "Centre des maladies cancéreux Jendouba",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "L'ACQUISITION D'ACCESSOIRES ET DE REACTIFS POUR LE SERVICE DE BIOLOGIE MEDICALE (unité de biologie moleculaireاستشارة عدد' 47/2026 تتعلق ب",
-    "dernier_delai": "09/12/2026 09:10",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200797",
     "acheteur_public": "Centre de formation et d’apprentissage de  Sidi Bouzid",
     "date_publication": "03/12/2026",
@@ -5904,22 +7808,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200795",
-    "acheteur_public": "TUNISAIR",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "Achat d'articles publicitaires personnalisés TU",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200794",
-    "acheteur_public": "Hôpital Régional DE KHEIREDDINE",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "تزويد وتركيز ستائر",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200793",
     "acheteur_public": "Centre de formation et d’apprentissage de  Sidi Bouzid",
     "date_publication": "03/12/2026",
@@ -5933,14 +7821,6 @@
     "date_publication": "03/12/2026",
     "objet_consultation": "Acquisition de matériels électroménagers",
     "dernier_delai": "11/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200790",
-    "acheteur_public": "Hôpital Régional DE KHEIREDDINE",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "Fourniture et pose des Climatiseurs",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -5973,14 +7853,6 @@
     "date_publication": "03/12/2026",
     "objet_consultation": "Entretien et réparation des routes",
     "dernier_delai": "14/12/2026 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200784",
-    "acheteur_public": "Hôpital Habib Thameur de Tunis",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "CONSULTATION POUR LES CATHETERS CENTRAUX TYPE BROVIAC",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -6168,14 +8040,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200750",
-    "acheteur_public": "Foyer universitaire Nabeul",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "pack controleur et point d'acces wifi",
-    "dernier_delai": "09/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200748",
     "acheteur_public": "Prison sers",
     "date_publication": "03/12/2026",
@@ -6229,14 +8093,6 @@
     "date_publication": "03/12/2026",
     "objet_consultation": "fil d’attente",
     "dernier_delai": "10/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200742",
-    "acheteur_public": "Compagnie des Phosphates de Gafsa",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "ذات حمولة 30 طنا للقيام باشغال بوحدة مغاسل المتلوي grueكراء الة رافعة",
-    "dernier_delai": "09/12/2026 10:30",
     "categorie": "shopping_mall"
   },
   {
@@ -6480,14 +8336,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200704",
-    "acheteur_public": "Hôpital Hédi Chaker Sfax",
-    "date_publication": "03/12/2026",
-    "objet_consultation": "اقتناء دفاتر ومطبوعات إدارية لفائدة المستشفى",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200703",
     "acheteur_public": "Commune sidi Bouzid",
     "date_publication": "03/12/2026",
@@ -6528,11 +8376,19 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "",
-    "acheteur_public": "المدرسة الوطنية للحرس الوطني ببئر بورقبة",
+    "numero_consultation": "S20261200695",
+    "acheteur_public": "Direction régional des Douanes de Tunis Sud",
     "date_publication": "03/12/2026",
-    "objet_consultation": "ACHAT CADEAUX",
-    "dernier_delai": "09/12/2026 10:00",
+    "objet_consultation": "Acquisition et livraison des équipements et matériels de Bureau destinée aux besoins de la Direction Régionale des Douanes de Tunis Sud",
+    "dernier_delai": "14/12/2026 10:00",
+    "categorie": "shopping_mall"
+  },
+  {
+    "numero_consultation": "S20261200696",
+    "acheteur_public": "Gouvernorat Kasserine",
+    "date_publication": "03/12/2026",
+    "objet_consultation": "إختيار صحيفة يومية لنشر الإعلانات",
+    "dernier_delai": "15/12/2026 09:30",
     "categorie": "shopping_mall"
   },
   {
@@ -6680,14 +8536,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200674",
-    "acheteur_public": "Commune matmata nouvelle",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Acquisition des cartouches d'impression pour la municipalité de Matmata Nouvelle",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200673",
     "acheteur_public": "Commissariat Régional des Affaires Culturelles de Tunis",
     "date_publication": "02/12/2026",
@@ -6752,27 +8600,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200664",
-    "acheteur_public": "Commune de Soukra",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Exécution d'une plateforme pour la citerne gasoil au parc municipal de la Soukra",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200653",
     "acheteur_public": "Commune Zouiet Kontoch",
     "date_publication": "02/12/2026",
     "objet_consultation": "مشروع تنوير العمومي",
     "dernier_delai": "23/12/2026 14:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200659",
-    "acheteur_public": "Commune Mareth",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "دراسة تنوير عمومي و تهيئة مفترق",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -6816,14 +8648,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200654",
-    "acheteur_public": "Commune de Jendouba",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "achat petit materiel",
-    "dernier_delai": "09/12/2026 10:30",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200652",
     "acheteur_public": "Commune de Msaken",
     "date_publication": "02/12/2026",
@@ -6856,14 +8680,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200649",
-    "acheteur_public": "Commune de Jendouba",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "achat des vetement de protection",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200646",
     "acheteur_public": "Commune de Gremda",
     "date_publication": "02/12/2026",
@@ -6888,14 +8704,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200642",
-    "acheteur_public": "Centre de Traumatologie et des Grands Brûles",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Acquisition Balance industrielle",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200638",
     "acheteur_public": "Ministère de la Défense Nationale",
     "date_publication": "02/12/2026",
@@ -6909,22 +8717,6 @@
     "date_publication": "02/12/2026",
     "objet_consultation": "Consultation pour acquisition de matériels informatiques Décembre 2026",
     "dernier_delai": "16/12/2026 10:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200634",
-    "acheteur_public": "Commune de HammamChott",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "اقتناء مواد تنظيف",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200633",
-    "acheteur_public": "Commissariat régional de la femme, de la famille et de l’enfance et des personnes âgées de Sousse",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "استشارة اقتناء وحدات صوتية لفائدة مؤسسات الطفولة لسنة 2026",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -6949,22 +8741,6 @@
     "date_publication": "02/12/2026",
     "objet_consultation": "Acquisition des materiels informatique",
     "dernier_delai": "11/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200626",
-    "acheteur_public": "Ministère de la Défense Nationale",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "أشغال صنع ونقل نجارة أليمنيوم لفائدة الإدارة العامة للأشغال",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200628",
-    "acheteur_public": "Ministère de la Défense Nationale",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "إقتناء وتسليم معدات وتجهيزات مطبخ لفائدة الإدارة العامة للأشغال.",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -7013,14 +8789,6 @@
     "date_publication": "02/12/2026",
     "objet_consultation": "حول صيانة منظومة كشف و إطفاء آلي للحرائق بمباني تابعة لوزارة الدفاع الوطني",
     "dernier_delai": "16/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200617",
-    "acheteur_public": "Prison de Belli",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Acquisition des équipements culinaires pour prison BELLI",
-    "dernier_delai": "09/12/2026 11:00",
     "categorie": "shopping_mall"
   },
   {
@@ -7077,14 +8845,6 @@
     "date_publication": "02/12/2026",
     "objet_consultation": "اقتناء و تركيز كاميرات مراقبة بالطاقة الشمسية",
     "dernier_delai": "16/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200606",
-    "acheteur_public": "Agence de Promotion des Investissements Agricoles",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Transport de mobilier et équipements de bureau",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -7240,14 +9000,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200572",
-    "acheteur_public": "Hôpital d’Enfants",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "«ACQUISITION DES TENUES DE TRAVAIL",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200571",
     "acheteur_public": "Restaurant Universitaire Khireddine Tounsi Jerba",
     "date_publication": "02/12/2026",
@@ -7264,27 +9016,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200569",
-    "acheteur_public": "Cité universitaire Kelibia",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "matériels informatique divers",
-    "dernier_delai": "08/12/2026 20:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200567",
     "acheteur_public": "Trésorerie régionale des finances tunis2",
     "date_publication": "02/12/2026",
     "objet_consultation": "Acquisition du meuble",
     "dernier_delai": "17/12/2026 13:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200568",
-    "acheteur_public": "Cité universitaire Kelibia",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Kit nano-ordinateur",
-    "dernier_delai": "08/12/2026 20:00",
     "categorie": "shopping_mall"
   },
   {
@@ -7336,22 +9072,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200552",
-    "acheteur_public": "Commune Djedeida",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "إقتناء إطارات مطاطية لمعدات البلدية لسنة 2026",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200550",
-    "acheteur_public": "trésorerie régionale de Jendouba",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Destructeur de papiers",
-    "dernier_delai": "09/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200547",
     "acheteur_public": "Ecole Supérieure d’Agriculture du Kef",
     "date_publication": "02/12/2026",
@@ -7392,14 +9112,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200541",
-    "acheteur_public": "Centre Régional De Contrôle Des Impôts De Monastir",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "achat équipement informatiques",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200540",
     "acheteur_public": "Commissariat régional des affaires culturelles de monastir",
     "date_publication": "02/12/2026",
@@ -7429,14 +9141,6 @@
     "date_publication": "02/12/2026",
     "objet_consultation": "إقتناء لوازم الطبع و الاعلامية",
     "dernier_delai": "10/12/2026 08:55",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200539",
-    "acheteur_public": "Institut Supérieur des Sciences Appliquées et de Technologie de Sousse",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "acquisition de Chariot de transport à plateforme et charrette manuelle",
-    "dernier_delai": "09/12/2026 11:00",
     "categorie": "shopping_mall"
   },
   {
@@ -7485,14 +9189,6 @@
     "date_publication": "02/12/2026",
     "objet_consultation": "Acquisition de Fourniture de Bureau et de consommables informatiques /d'impression (Toners)",
     "dernier_delai": "10/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200523",
-    "acheteur_public": "Commune de Teboulba",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "إقتناء معدات و لوازم الإعلامية",
-    "dernier_delai": "09/12/2026 08:55",
     "categorie": "shopping_mall"
   },
   {
@@ -7568,27 +9264,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200509",
-    "acheteur_public": "Centre de reeducation des enfants mineurs sidi el hani",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "consultation d'achat cartouche toner",
-    "dernier_delai": "09/12/2026 08:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200506",
     "acheteur_public": "Ecole Supérieure des Sciences et Techniques de la Santé de Tunis",
     "date_publication": "02/12/2026",
     "objet_consultation": "travaux d’entretien et la mise en fonctionnement de l’ensemble des caméras  existantes à l’Ecole",
     "dernier_delai": "11/12/2026 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200501",
-    "acheteur_public": "Ecole Nationale d’Ingénieurs de Sfax",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Achat papier pour autoclave aux profit Labo ENIS",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -7600,27 +9280,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200497",
-    "acheteur_public": "Ecole Nationale d’Ingénieurs de Sfax",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Achat unité de filtration en verre aux profit labo ENIS",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200494",
     "acheteur_public": "Commune de Médenine",
     "date_publication": "02/12/2026",
     "objet_consultation": "إنجاز أشغال صيانة واصلاح شبكات الري بالمساحات الخضراء ببلدية مدنين",
     "dernier_delai": "11/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200489",
-    "acheteur_public": "Commune Sayada",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Acquisition fourniture du bereau",
-    "dernier_delai": "08/12/2026 15:00",
     "categorie": "shopping_mall"
   },
   {
@@ -7637,14 +9301,6 @@
     "date_publication": "02/12/2026",
     "objet_consultation": "اختبار فني للقاعة الكبرى بدار الشباب كندار",
     "dernier_delai": "11/12/2026 14:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200486",
-    "acheteur_public": "Ecole Supérieure des Sciences et Techniques de la Santé de Tunis",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "MATERIELS D’ENSEIGNEMENT",
-    "dernier_delai": "09/12/2026 09:30",
     "categorie": "shopping_mall"
   },
   {
@@ -7672,35 +9328,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200472",
-    "acheteur_public": "Institut Supérieur d’Administration des Affaires de Sfax",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "صيانة الشبكة الهاتفية",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200471",
     "acheteur_public": "Centre de Recherches et d’Etudes de Sécurité Sociale",
     "date_publication": "02/12/2026",
     "objet_consultation": "aquisition de logiciels informatiques (statistique)",
     "dernier_delai": "14/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200470",
-    "acheteur_public": "Commune Sayada",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "Acquisition de produit de nettoyage",
-    "dernier_delai": "08/12/2026 15:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200469",
-    "acheteur_public": "Prison sers",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "معدات تنشيط",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -7717,14 +9349,6 @@
     "date_publication": "02/12/2026",
     "objet_consultation": "القيام بأشغال بناء مكتب وتركيز الخزف المطلى بالمطبخ \" يد عاملة فقط\"",
     "dernier_delai": "14/12/2026 08:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200463",
-    "acheteur_public": "Institut Supérieur d’Administration des Affaires de Sfax",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "اقتناء لوازم اعلامية",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -7773,14 +9397,6 @@
     "date_publication": "02/12/2026",
     "objet_consultation": "Acquisition, installation et mise en service de pointeuses biométriques",
     "dernier_delai": "25/12/2026 10:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200229",
-    "acheteur_public": "Groupement de santé de base de Gafsa",
-    "date_publication": "02/12/2026",
-    "objet_consultation": "aquisition et mise en marche d'une colone d'endoscopie video digestive pour la direction regionale de sante de gafsa",
-    "dernier_delai": "14/12/2026 08:00",
     "categorie": "shopping_mall"
   },
   {
@@ -7952,27 +9568,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200314",
-    "acheteur_public": "Commune Khenis",
-    "date_publication": "01/12/2026",
-    "objet_consultation": "PROJET DE MODERNISATION DES VOIRIES",
-    "dernier_delai": "31/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200333",
     "acheteur_public": "Société Tunisienne d’Electricité et de Gaz",
     "date_publication": "01/12/2026",
     "objet_consultation": "Fourniture de deux chaînes porteuses pour la grille rotative de filtration d’eau de mer de l’étape A du Groupement de Production de Radès",
     "dernier_delai": "13/01/2027 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200255",
-    "acheteur_public": "Télévision Tunisienne",
-    "date_publication": "01/12/2026",
-    "objet_consultation": "REPARATION ,FOURNITURE ET POSE D’UN LOT DE PIECES DE RECHANGES ET MISE EN MARCHE DES ASCENSEURS ET MONTE CHARGE DE TYPE KONE INSTALLEE DANS LES LOCAUX DU SIEGE DE LA TELEVISION TUNISIENNE",
-    "dernier_delai": "08/12/2026 14:30",
     "categorie": "shopping_mall"
   },
   {
@@ -7997,14 +9597,6 @@
     "date_publication": "01/12/2026",
     "objet_consultation": "Acquisition de fournitures électriques, informatiques et audiovisuelles au profit de l’ISET Siliana",
     "dernier_delai": "10/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200244",
-    "acheteur_public": "Direction régionale des affaires sociales kairouan",
-    "date_publication": "01/12/2026",
-    "objet_consultation": "اقتناء معدات مختلفة لبعث مشروع لحام في اطار برنامج التمكين الاقتصادي",
-    "dernier_delai": "09/12/2026 12:00",
     "categorie": "shopping_mall"
   },
   {
@@ -8060,7 +9652,7 @@
     "acheteur_public": "Commissariat Regional des Affaires culturelles Ben Arous",
     "date_publication": "01/12/2026",
     "objet_consultation": "إقتناء أثاث مكتبي لفائدة المندوبية الجهوية للشؤون الثقافية بولاية بن عروس والمؤسسات الراجعة لها بالنظر",
-    "dernier_delai": "10/12/2026 15:19",
+    "dernier_delai": "14/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -8288,14 +9880,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200170",
-    "acheteur_public": "Mairie de Tunis",
-    "date_publication": "01/12/2026",
-    "objet_consultation": "Réparation et installation du malaxeur de la centrale d’enrobé à chaud.",
-    "dernier_delai": "09/12/2026 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200168",
     "acheteur_public": "Commune Chaouachi",
     "date_publication": "01/12/2026",
@@ -8365,14 +9949,6 @@
     "date_publication": "01/12/2026",
     "objet_consultation": "assurance des batiments pour l'année 2027",
     "dernier_delai": "21/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261200136",
-    "acheteur_public": "Commune de Msaken",
-    "date_publication": "01/12/2026",
-    "objet_consultation": "chauffe eau solaire de 500 littres",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -8528,14 +10104,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261200060",
-    "acheteur_public": "Mairie de Tunis",
-    "date_publication": "01/12/2026",
-    "objet_consultation": "Acquisition de pièces de rechange pour les équipements de traitement des fluides des installations sportives, pour la troisième fois.",
-    "dernier_delai": "09/12/2026 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261200057",
     "acheteur_public": "Commune de Teboulba",
     "date_publication": "01/12/2026",
@@ -8556,7 +10124,7 @@
     "acheteur_public": "Société de Transport Des Hydrocarbures Par Pipelines de Tunis",
     "date_publication": "01/12/2026",
     "objet_consultation": "Acquisition des tickets cadeaux de fin d'année 2026 pour les agents de SOTRAPIL",
-    "dernier_delai": "13/12/2026 10:00",
+    "dernier_delai": "14/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -8725,14 +10293,6 @@
     "date_publication": "01/12/2026",
     "objet_consultation": "DISQUE DUR EXTERNE",
     "dernier_delai": "15/12/2026 08:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261107219",
-    "acheteur_public": "Cité des Sciences à Tunis",
-    "date_publication": "01/12/2026",
-    "objet_consultation": "Acquisition de fournitures électriques, lampes et lustreries",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -8952,14 +10512,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261107231",
-    "acheteur_public": "Agence Tunisienne de la Formation Professionnelle",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "Choix d'un Bureau de Contrôle pour la réalisation des expertises pourtant sur l’installation électrique et la sécurité incendie du centre sectoriel de formation en cuir et chaussure de TAZARKA et du centre sectoriel de formation de centre d’excellence des métiers de l’industrie aéronautique MGHIRA et pour le contrôle de la conformité des travaux d’installation de gaz pour le Centre Sectoriel de Formation en Cuir et Chaussures de Sakiet Ezzit (CSFCC)",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261107230",
     "acheteur_public": "Agence Tunisienne de la Formation Professionnelle",
     "date_publication": "30/11/2026",
@@ -9037,22 +10589,6 @@
     "date_publication": "30/11/2026",
     "objet_consultation": "إعداد دراسة جيوتقنية بموقع الدريبة بالقلعة الكبرى",
     "dernier_delai": "14/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261107214",
-    "acheteur_public": "Commissariat régional de la femme, de la famille et de l’enfance de Nabeul",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "اقتناء وتوزيع وتركيب اثاث لفائدة مؤسسات الطفولة ومكتب مندوب حماية الطفولة قرنبالية",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261107212",
-    "acheteur_public": "Commune de Kasserine",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "اقتناء مضبب حراري",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -9152,14 +10688,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261107186",
-    "acheteur_public": "Prison de Belli",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "Acquisition d'équipements pour prison BELLI",
-    "dernier_delai": "09/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261107185",
     "acheteur_public": "Conseil Régional du Gouvernorat de Nabeul",
     "date_publication": "30/11/2026",
@@ -9176,35 +10704,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261107183",
-    "acheteur_public": "Prison de Belli",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "Acquisition des équipements administratifs pour prison BELLI",
-    "dernier_delai": "09/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261107182",
-    "acheteur_public": "Prison de Belli",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "Acquisition des équipements de santé pour prison BELLI",
-    "dernier_delai": "09/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261107181",
     "acheteur_public": "Ministère des Domaines de l’Etat et des Affaires Foncières",
     "date_publication": "30/11/2026",
     "objet_consultation": "عقد خدمات الصيانة والإصلاح للآلات الناسخة التابعة لوزارة املاك الدولة والشؤون العقارية",
     "dernier_delai": "14/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261107180",
-    "acheteur_public": "Prison de Belli",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "Acquisition des produits de nettoyage pour prison BELLI",
-    "dernier_delai": "09/12/2026 11:00",
     "categorie": "shopping_mall"
   },
   {
@@ -9264,27 +10768,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261107158",
-    "acheteur_public": "CENTRE DE FORMATION PROFESSIONNELLE AGRICOLE SIDI BOUROUIS",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "Consultation n° 41/2026 (2ème fois) Pour l'acquisition de matériel agricole",
-    "dernier_delai": "09/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261107156",
-    "acheteur_public": "Groupement de santé de base EL Kef",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "matériel consommable prothèse dentaire",
-    "dernier_delai": "09/12/2026 08:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261107150",
     "acheteur_public": "Institut Préparatoire aux Etudes d’Ingénieurs de Tunis",
     "date_publication": "30/11/2026",
     "objet_consultation": "Recrutement d’un organisme certificateur accrédité pour la certification du Système de Management de la Qualité selon les exigences de la norme ISO 9001 version 2015 et du Système de Management pour les Organismes d’Education /formation (SMOE) conforme à la norme ISO 21001 version 2018 de l'Institut Préparatoire aux Etudes d’Ingénieur de Tunis",
-    "dernier_delai": "10/12/2026 10:00",
+    "dernier_delai": "10/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -9408,27 +10896,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261107085",
-    "acheteur_public": "Le Conseil régional Zaghouan",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "travaux réparation locaux chaudières GOUVERNORAT DE ZAGHOUAN",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261107083",
     "acheteur_public": "Restaurant Universitaire Nabeul",
     "date_publication": "30/11/2026",
     "objet_consultation": "Achat Marmite de cuisson professionnelle",
     "dernier_delai": "10/12/2026 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261107082",
-    "acheteur_public": "Hôpital La Rabta de Tunis",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "acquisition des barricades de circulation remplis d'eau",
-    "dernier_delai": "09/12/2026 10:08",
     "categorie": "shopping_mall"
   },
   {
@@ -9632,22 +11104,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261106918",
-    "acheteur_public": "Gouvernorat de sousse",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "أشغال تهيئة المسكن الوظيفي التابع لمعتمدية القلعة الصغرى",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261106910",
-    "acheteur_public": "Gouvernorat de sousse",
-    "date_publication": "30/11/2026",
-    "objet_consultation": "تهيئة المسكن الوظيفي لمعتمد سوسة جوهرة",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261106914",
     "acheteur_public": "Caisse Nationale de la Sécurité Sociale",
     "date_publication": "30/11/2026",
@@ -9776,22 +11232,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261106882",
-    "acheteur_public": "Institut Sylvo-Pastoral de Tabarka",
-    "date_publication": "28/11/2026",
-    "objet_consultation": "Consultation 27/2026 pour acquisition des outils de laboratoire",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261106880",
-    "acheteur_public": "Hôpital Habib Thameur de Tunis",
-    "date_publication": "28/11/2026",
-    "objet_consultation": "Acquisition mobiliers de bureaux pour l'unité d'Urgence d'Ophtalmologie à Hopital Habib Thameur",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261106879",
     "acheteur_public": "Restaurant Universitaire Mustapha Khraief Zaghwen",
     "date_publication": "28/11/2026",
@@ -9813,14 +11253,6 @@
     "date_publication": "28/11/2026",
     "objet_consultation": "Acquisition des divers outillages medicaux pour la policlinique cnss de bizerte.",
     "dernier_delai": "16/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261106869",
-    "acheteur_public": "مجمع الصحة الاساسية منزل شاكر عقارب",
-    "date_publication": "28/11/2026",
-    "objet_consultation": "huile de véhicules administratifs et ambulance",
-    "dernier_delai": "09/12/2026 08:45",
     "categorie": "shopping_mall"
   },
   {
@@ -9893,14 +11325,6 @@
     "date_publication": "27/11/2026",
     "objet_consultation": "فرز ومعالجة وحفظ وثائق ذات طابع فني وتاريخي بالأرشيف الانتقالي للإدارة الجهوية للتجهيز والإسكان بتونس",
     "dernier_delai": "14/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261106822",
-    "acheteur_public": "Commune de Chenini Nahal",
-    "date_publication": "27/11/2026",
-    "objet_consultation": "تهيئة المستودع البلدي",
-    "dernier_delai": "09/12/2026 14:00",
     "categorie": "shopping_mall"
   },
   {
@@ -9984,14 +11408,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261106549",
-    "acheteur_public": "Société Tunisienne d’Electricité et de Gaz",
-    "date_publication": "27/11/2026",
-    "objet_consultation": "Exécution des travaux restants et inachevés du gazoduc de diamètre 12 pouces par forages dirigés horizontaux (HDD), des traversées de routes et des digues au niveau de la ville de SIDI BOUZID.",
-    "dernier_delai": "09/12/2026 12:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261106541",
     "acheteur_public": "TUNISAIR",
     "date_publication": "27/11/2026",
@@ -10029,14 +11445,6 @@
     "date_publication": "27/11/2026",
     "objet_consultation": "إقتناء مواد صحية وحديدية لفائدة المصالح المركزية بوزارة الشباب والرياضة للمرة الثالثة بعنوان سنة 2026",
     "dernier_delai": "10/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261106520",
-    "acheteur_public": "Centre de vacance et loisirs pour enfants Hamamet",
-    "date_publication": "27/11/2026",
-    "objet_consultation": "دهن و تبييض المركز",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -10152,14 +11560,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261106466",
-    "acheteur_public": "Conseil Régional de Sfax",
-    "date_publication": "27/11/2026",
-    "objet_consultation": "القيام بالمراقبة الفنية لمشروع بناء الطابق العلوي الثاني من الجناح الشرقي لمبيت الإطارات و الأعوان بمقر الفوج الجهوي لحفظ النظام بصفاقس",
-    "dernier_delai": "09/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261106404",
     "acheteur_public": "Compagnie des Transports par Pipe- lines au Sahara",
     "date_publication": "27/11/2026",
@@ -10197,14 +11597,6 @@
     "date_publication": "27/11/2026",
     "objet_consultation": "ACQUISITION DES CONSOMMABLES POUR APPAREILS D'EXPLORATION FONCTIONNELS (APPAREILS ECG, APPAREILS OPHTALMO ET SPIROMETRES)",
     "dernier_delai": "12/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261106396",
-    "acheteur_public": "Régie des Alcools",
-    "date_publication": "27/11/2026",
-    "objet_consultation": "ACQUISITION PIECES DE RECHANGES AUTOS",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -10256,14 +11648,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261106358",
-    "acheteur_public": "Direction Générale des Prisons et de la Rééducation",
-    "date_publication": "27/11/2026",
-    "objet_consultation": "diagnostic et réparation d'onduleur",
-    "dernier_delai": "09/12/2026 14:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261106352",
     "acheteur_public": "Hopital de circonscription de REGUEB",
     "date_publication": "27/11/2026",
@@ -10309,22 +11693,6 @@
     "date_publication": "27/11/2026",
     "objet_consultation": "تهيئة المركز الصحة الاساسية بالرويسات الشبيكة",
     "dernier_delai": "15/12/2026 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261106331",
-    "acheteur_public": "Conseil Régional de Sfax",
-    "date_publication": "27/11/2026",
-    "objet_consultation": "القيام بالمراقبة الفنية لمشروع تركيز محطة تحويل كهربائية خاصة بإقليم الحرس البحري بالوسط بصفاقس",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261106329",
-    "acheteur_public": "Conseil Régional de Sfax",
-    "date_publication": "27/11/2026",
-    "objet_consultation": "القيام بالمراقبة الفنية لمشروع بناء المصلحة الجهوية لطلائع السجون بمقر الفوج الجهوي لحفظ النظام بصفاقس",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -10500,7 +11868,7 @@
     "acheteur_public": "Office de l’Aviation Civile et des Aéroports",
     "date_publication": "27/11/2026",
     "objet_consultation": "ACQUISITION DE BACS RECTANGULAIRE EN PLASTIQUE (176-2026)",
-    "dernier_delai": "10/12/2026 10:00",
+    "dernier_delai": "18/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -10516,7 +11884,7 @@
     "acheteur_public": "Office de l’Aviation Civile et des Aéroports",
     "date_publication": "27/11/2026",
     "objet_consultation": "ACQUISITION DE TENUES MEDICALES (175-2026)",
-    "dernier_delai": "10/12/2026 10:00",
+    "dernier_delai": "15/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -10573,22 +11941,6 @@
     "date_publication": "27/11/2026",
     "objet_consultation": "acquisition des chaines",
     "dernier_delai": "10/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261106230",
-    "acheteur_public": "Commune de Nabeul",
-    "date_publication": "27/11/2026",
-    "objet_consultation": "travaux d’entretien et de réparation extérieure dans le siège du palais de la municipalité de Nabeul",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261106215",
-    "acheteur_public": "Commissariat régional de l’éducation de Ben Arous",
-    "date_publication": "26/11/2026",
-    "objet_consultation": "استشارة عدد 85-2026 تتعلق بأشغال هدم و إعادة بناء سياج بالمدرسة الابتدائية منجي سليم برادس",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -10776,14 +12128,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261106041",
-    "acheteur_public": "Office National de l’Assainissement",
-    "date_publication": "26/11/2026",
-    "objet_consultation": "Acquisition d’un lot de divers filtres",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261106038",
     "acheteur_public": "Conseil régional de siliana",
     "date_publication": "26/11/2026",
@@ -10909,14 +12253,6 @@
     "date_publication": "26/11/2026",
     "objet_consultation": "أشغال شراء وتركيب العشب بالمفترقات الرئيسية بمدينة تطاوين",
     "dernier_delai": "11/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105952",
-    "acheteur_public": "Restaurant universitaire de Bizerte",
-    "date_publication": "26/11/2026",
-    "objet_consultation": "achat de meuble de bureau",
-    "dernier_delai": "08/12/2026 23:56",
     "categorie": "shopping_mall"
   },
   {
@@ -11056,14 +12392,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261105794",
-    "acheteur_public": "Université de Gabès",
-    "date_publication": "26/11/2026",
-    "objet_consultation": "Acquisition et mise en place d'une solution des gestion des examens universitaires au profit des établissements relevant de l'Université de Gabès",
-    "dernier_delai": "09/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261105790",
     "acheteur_public": "Hôpital Fattouma Bourguiba de Monastir",
     "date_publication": "26/11/2026",
@@ -11109,14 +12437,6 @@
     "date_publication": "26/11/2026",
     "objet_consultation": "اقتناء وتركيب منظومة تهوئة متكامل بغرف الاحتفاظ باقليم الامن الوطني بالقيروان",
     "dernier_delai": "14/12/2026 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105752",
-    "acheteur_public": "Conseil regional de beja",
-    "date_publication": "26/11/2026",
-    "objet_consultation": "أشغال ربط محول كهربائي للإنارة العمومية بقبلاط",
-    "dernier_delai": "08/12/2026 17:30",
     "categorie": "shopping_mall"
   },
   {
@@ -11204,7 +12524,7 @@
     "acheteur_public": "Société d’Exploitation du Canal et des Adductions des Eaux du Nord",
     "date_publication": "26/11/2026",
     "objet_consultation": "TRAVAUX DE REPRISE DES JOINTS DES AQUEDUCS 1-2 ET 3 DU CANAL MEDJERDAH CAP BON PENDANT LA PERIODE DE L’ARRET TECHNIQUE 2027",
-    "dernier_delai": "08/12/2026 16:00",
+    "dernier_delai": "15/12/2026 16:00",
     "categorie": "shopping_mall"
   },
   {
@@ -11272,14 +12592,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261105646",
-    "acheteur_public": "Conseil régional de Gabès",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "أشغال تهيئة و ترصيف بمعتمدية مطماطة الجديدة ضمن البرنامج الجهوي للتنمية لسنة 2025 بولاية قابس",
-    "dernier_delai": "09/12/2026 08:30",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261105647",
     "acheteur_public": "Conseil regional de ben arous",
     "date_publication": "25/11/2026",
@@ -11293,22 +12605,6 @@
     "date_publication": "25/11/2026",
     "objet_consultation": "acquisition d'une sablonneuse pour entretien des pelouses de stade au complexe sportif de Zarzis",
     "dernier_delai": "11/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105634",
-    "acheteur_public": "Commissariat régional de l’éducation de Siliana",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "TRAVAUX D'ENTRETIEN DES ECOLE PRIMAIRES DELEGATION ROUHIA:l ECOLE PRIMAIRES EDLIWETTE-CITE ENNOUR",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105629",
-    "acheteur_public": "Ministère de la Défense Nationale",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "حول تركيز منظومة المراقبة بالكاميرا بمخازن الإدارة العامة للهندسة العسكرية",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -11352,27 +12648,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261105606",
-    "acheteur_public": "Présidence de la République",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "Acquisition de machines électriques au profit de la présidence de la République au titre de l'exercice 2026",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261105608",
     "acheteur_public": "Gouvernorat de Tozeur",
     "date_publication": "25/11/2026",
     "objet_consultation": "المراقبة الفنية لأشغال بناء مخبر تحاليل بالمستشفى المحلي بدقاش",
     "dernier_delai": "16/12/2026 15:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105603",
-    "acheteur_public": "Université de Sfax",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "Mission comptable et fiscale au profit de Université de Sfax (Exercice 2026)",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -11388,7 +12668,7 @@
     "acheteur_public": "Société Tunisienne d’Electricité et de Gaz",
     "date_publication": "25/11/2026",
     "objet_consultation": "Acquisition et installation baie de disques",
-    "dernier_delai": "10/12/2026 17:00",
+    "dernier_delai": "15/12/2026 17:00",
     "categorie": "shopping_mall"
   },
   {
@@ -11440,43 +12720,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261105543",
-    "acheteur_public": "المستشفى العسكري بقابس",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "المراقبة الفنية لأشغال بناء مخازن لحفظ العتاد",
-    "dernier_delai": "09/12/2026 09:59",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105525",
-    "acheteur_public": "Ministère du Tourisme et de l’Artisanat",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "Consultation de refonte du réseau informatique et téléphonique interne au Ministère du Tourisme",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261105522",
     "acheteur_public": "Hôpital De Circonscription De Bir El Hfay",
     "date_publication": "25/11/2026",
     "objet_consultation": "اقتناء اللوازم الطبيّة طيلة سنة 2027",
     "dernier_delai": "15/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105461",
-    "acheteur_public": "Etablissement de la cité médicale les Aghlabides à Kairouan",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "Acquisition de tickets restaurant",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105514",
-    "acheteur_public": "Commune de Bouarada",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "إعـــلان إستشارة عبر منظومة الشراء العمومـــي على الخط TUNEPS عقصد إقتناء صهريج مياه صالح للشرب ـــدد 21/2026",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -11520,14 +12768,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261105473",
-    "acheteur_public": "Cité des Sciences à Tunis",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "Réalisation des travaux d’entretien et curage des réseaux et regards de la Cité des Sciences à Tunis.",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261105475",
     "acheteur_public": "Office National de l’Assainissement",
     "date_publication": "25/11/2026",
@@ -11552,14 +12792,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261105464",
-    "acheteur_public": "Office de la Topographie et du Cadastre",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "Acquisition et installation des standards téléphoniques",
-    "dernier_delai": "08/12/2026 17:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261105459",
     "acheteur_public": "Commune de Tataouine",
     "date_publication": "25/11/2026",
@@ -11581,14 +12813,6 @@
     "date_publication": "25/11/2026",
     "objet_consultation": "Travaux de réparation et remise en état des logements sis à « BORJ TOUIL, OMAR MOKTHAR, MGHIRA, BORJ CEDRIA »",
     "dernier_delai": "09/12/2026 16:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105445",
-    "acheteur_public": "Commune Talalsa",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "إقتناء قطاع غيار لفائدة سيارة ادارية من نوع SYMBOLE modèle 2019",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -11621,14 +12845,6 @@
     "date_publication": "25/11/2026",
     "objet_consultation": "Avis \"dépôt des dossiers de propositions de services des Concepteurs 2027\"",
     "dernier_delai": "05/01/2027 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105435",
-    "acheteur_public": "Institut National de Neurologie Tunis",
-    "date_publication": "25/11/2026",
-    "objet_consultation": "Chariot de prélèvement",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -11708,7 +12924,7 @@
     "acheteur_public": "Office de l’Aviation Civile et des Aéroports",
     "date_publication": "24/11/2026",
     "objet_consultation": "ACQUISITION DES ACCESSOIRES ET CONSOMMABLES POUR GARAGE AUTOMOBILE (174-2026)",
-    "dernier_delai": "10/12/2026 10:00",
+    "dernier_delai": "15/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -11728,43 +12944,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261105335",
-    "acheteur_public": "Direction Régionale de l’Equipement, de l’Habitat et de l’Aménagement du Territoire de Jendouba",
-    "date_publication": "24/11/2026",
-    "objet_consultation": "أشغـال صيـانــة بمقــر فـــرع الإدارة الجهوية للتجهيز والإسكــان بعين دراهــم – بــرنــامج الصيــانــة 2026",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105331",
-    "acheteur_public": "Centre militaire de formation professionnelle de Béja",
-    "date_publication": "24/11/2026",
-    "objet_consultation": "إقتناء معدات ولوازم البحث العلمي",
-    "dernier_delai": "08/12/2026 16:35",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261105332",
     "acheteur_public": "Société Tunisienne d’Electricité et de Gaz",
     "date_publication": "24/11/2026",
     "objet_consultation": "Fourniture de deux pompes électriques centrifuges pour le relevage des eaux de la fosse de neutralisation de la centrale étape D du Groupement de Production de Sousse.",
     "dernier_delai": "29/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105178",
-    "acheteur_public": "Centre de formation professionnelle agricole de Testour",
-    "date_publication": "24/11/2026",
-    "objet_consultation": "CFPA de Testour",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105330",
-    "acheteur_public": "Centre de formation professionnelle agricole de Testour",
-    "date_publication": "24/11/2026",
-    "objet_consultation": "CFPA de Testour",
-    "dernier_delai": "09/12/2026 09:00",
     "categorie": "shopping_mall"
   },
   {
@@ -11816,22 +13000,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261105303",
-    "acheteur_public": "Hôpital Circonscription de sidi alouane",
-    "date_publication": "24/11/2026",
-    "objet_consultation": "Consultation N 27/2026 pour acquisition Retinographe pour HC SIDI ALOUANE",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105276",
-    "acheteur_public": "Hôpital Régional de Tataouine",
-    "date_publication": "24/11/2026",
-    "objet_consultation": "اقتناء مواد و معدات إعلامية و مواد استهلاكية لمعدات الطباعة و النسخ لفائدة المستشفى الجهوي بتطاوين خلال سنة 2027",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261105260",
     "acheteur_public": "Conseil régional de Sidi Bouzid",
     "date_publication": "24/11/2026",
@@ -11845,14 +13013,6 @@
     "date_publication": "24/11/2026",
     "objet_consultation": "القيام بالدراسة الجيوتقنية: لمشروع تهيئة مقر الإدارة الجهوية للتجارة وتنمية الصادرات بسيدي بوزيد",
     "dernier_delai": "11/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105255",
-    "acheteur_public": "Instance Supérieure Indépendante pour les Élections",
-    "date_publication": "24/11/2026",
-    "objet_consultation": "ACQUISITION DE MOBILIER DE BUREAU",
-    "dernier_delai": "08/12/2026 16:00",
     "categorie": "shopping_mall"
   },
   {
@@ -12056,27 +13216,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261105125",
-    "acheteur_public": "Cité Universitaire El Farabi Sousse",
-    "date_publication": "23/11/2026",
-    "objet_consultation": "Travaux d'aménagement",
-    "dernier_delai": "09/12/2026 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261105122",
     "acheteur_public": "Commissariat regional de la jeunesse et des sports de Tataouine",
     "date_publication": "23/11/2026",
     "objet_consultation": "équipements et logiciels de système de contrôle de présence pour les établissements de jeunesse de la région de Tataouine Au titre de l’année 2026",
     "dernier_delai": "10/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105119",
-    "acheteur_public": "Commissariat régionale de la femme famille enfance et de seniors de Médenine",
-    "date_publication": "23/11/2026",
-    "objet_consultation": "اقتناء مواد تنشيط لفائدة المؤسسات العمومية للطفولة بولاية مدنين",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -12125,14 +13269,6 @@
     "date_publication": "23/11/2026",
     "objet_consultation": "Acquisition des Equipements Sportifs au profit de l’Université de Monastir et ses établissements ˝ Complément˝",
     "dernier_delai": "15/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261105071",
-    "acheteur_public": "Direction Générale des Impôts",
-    "date_publication": "23/11/2026",
-    "objet_consultation": "Consultation N 652026 relative a la realisation des travaux d entretien et d amenagement du batiment abritant le siege de l Unite du Controle National et des Enquetes Fiscales et le magasin de la Direction Generale des Impots situes au 10 Rue du Pakistan 1002 Tunis",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -12192,14 +13328,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261104989",
-    "acheteur_public": "Hôpital Fattouma Bourguiba de Monastir",
-    "date_publication": "23/11/2026",
-    "objet_consultation": "Acquisition de Sel iodé en pastille en sacs de 25 kg",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261104980",
     "acheteur_public": "Société de Transport Des Hydrocarbures Par Pipelines de Tunis",
     "date_publication": "23/11/2026",
@@ -12221,14 +13349,6 @@
     "date_publication": "23/11/2026",
     "objet_consultation": "اقتناء تجهيزات هيدروميكانيكية و كهربائية لمحطات الضخ بمنظومات الماء الصالح للشرب",
     "dernier_delai": "14/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261104960",
-    "acheteur_public": "TUNISAIR",
-    "date_publication": "23/11/2026",
-    "objet_consultation": "Choix d'un cabinet vérificateur conformément aux exigences du système CORSIA et de la réglementation ReFuelEU Aviation de l'Union Européenne",
-    "dernier_delai": "08/12/2026 15:00",
     "categorie": "shopping_mall"
   },
   {
@@ -12288,14 +13408,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261104944",
-    "acheteur_public": "Ecole Supérieure des Sciences Economiques et Commerciales de Tunis",
-    "date_publication": "23/11/2026",
-    "objet_consultation": "أشغال تهيأة وتجديد وصيانة دورات المياه",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261104942",
     "acheteur_public": "Gouvernorat de Kairouan",
     "date_publication": "23/11/2026",
@@ -12309,14 +13421,6 @@
     "date_publication": "23/11/2026",
     "objet_consultation": "استشارة لإقتناء معدات و تجهيزات صحية و كهربائية لفائدة إقليم الحرس الوطني بالقيروان",
     "dernier_delai": "10/12/2026 09:30",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261104926",
-    "acheteur_public": "Hôpital Fattouma Bourguiba de Monastir",
-    "date_publication": "23/11/2026",
-    "objet_consultation": "Fourniture et travaux d’installation d’une centrale d’oxygène au service pharmacologie de l’Hôpital Universitaire Fattouma Bourguiba de Monastir",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -12429,14 +13533,6 @@
     "date_publication": "20/11/2026",
     "objet_consultation": "Etude de rénovation d'éclairage au stade municipale en LED au cité d'Ezzouhour Sousse",
     "dernier_delai": "13/12/2026 17:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261104757",
-    "acheteur_public": "Société Régionale de Transport Gouvernorat du Kef",
-    "date_publication": "20/11/2026",
-    "objet_consultation": "Fabrication et installation d'abris pour voyageurs sur le réseau de la Société Régionale de Transport du Kef.",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -12568,14 +13664,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261104500",
-    "acheteur_public": "Université de Monastir",
-    "date_publication": "19/11/2026",
-    "objet_consultation": "EXPERTISE DE LA STUCTURS DES BATIMENTS A L’INSTITUT SUPERIEUR D’INFORMATIQUE DE MAHDIA",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261104485",
     "acheteur_public": "Société Nationale des Chemins de Fer Tunisiens",
     "date_publication": "19/11/2026",
@@ -12616,14 +13704,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261104426",
-    "acheteur_public": "Gouvernorat de Tataouine",
-    "date_publication": "19/11/2026",
-    "objet_consultation": "القيام بالدراسة الجيو تقنية لمشروع تهيئة قسم العيون و توسعة قسم الاشعة بالمستشفى الجهوي بتطاوين أعادة",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261104419",
     "acheteur_public": "TUNISAIR",
     "date_publication": "19/11/2026",
@@ -12656,22 +13736,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261104388",
-    "acheteur_public": "Commissariat Régional au Développement Agricole d’El Kef",
-    "date_publication": "19/11/2026",
-    "objet_consultation": "CONSULTATION N° 03/2026 2ème avis: Acquisition et Installation des portes et des fenètres en aluminium et ferforgés et revetment du sol au profit du laboratoire régional du CRDA du kef",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261104380",
-    "acheteur_public": "Centre National de l’Informatique",
-    "date_publication": "19/11/2026",
-    "objet_consultation": "Refonte et mise en service d'un nouveau site web et de charte graphique pour le Centre National de l’Informatique (CNI)",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261104373",
     "acheteur_public": "Gouvernorat de Gafsa",
     "date_publication": "19/11/2026",
@@ -12685,14 +13749,6 @@
     "date_publication": "19/11/2026",
     "objet_consultation": "Acquisition batteries pour véhicules et pour onduleurs informatiques",
     "dernier_delai": "10/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261104369",
-    "acheteur_public": "Centre National de l’Informatique",
-    "date_publication": "19/11/2026",
-    "objet_consultation": "choix d’un cabinet indépendant spécialisé en sécurité de l’information, habilité à réaliser des audits en cybersécurité",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -12808,14 +13864,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261104258",
-    "acheteur_public": "Commune de Mateur",
-    "date_publication": "18/11/2026",
-    "objet_consultation": "travaux d'aménagement marché bestiaux",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261104245",
     "acheteur_public": "Commune El Achech Boujarbouea El Aouadna Majel Edraj",
     "date_publication": "18/11/2026",
@@ -12864,14 +13912,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261104176",
-    "acheteur_public": "Direction régionale de la santé de zaghouan",
-    "date_publication": "18/11/2026",
-    "objet_consultation": "اقتناء نظارات طبية لفائدة البرنامج الوطني لصحة البصر بالوسط المدرسي بولاية زغوان",
-    "dernier_delai": "09/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261104168",
     "acheteur_public": "Commune de Msaken",
     "date_publication": "18/11/2026",
@@ -12880,51 +13920,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261104156",
-    "acheteur_public": "Commune Chorbane",
-    "date_publication": "18/11/2026",
-    "objet_consultation": "ACQUISITIOND'UN BROYEUR DE DECHETS VERTS AU PROFIT DE LA COMMUNE DE CHORBANE",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261104153",
-    "acheteur_public": "Société des Etudes et de Promotion de Tunis Sud",
-    "date_publication": "18/11/2026",
-    "objet_consultation": "Acquisition d’un matériel Informatique et Installation de Réseau",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261104155",
-    "acheteur_public": "Office National de la Famille et de la Population",
-    "date_publication": "18/11/2026",
-    "objet_consultation": "travaux mise en ouvre recommandations audi énergétique bâtiments et installation technique siège et annexes",
-    "dernier_delai": "08/12/2026 17:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261104142",
     "acheteur_public": "Compagnie des Phosphates de Gafsa",
     "date_publication": "18/11/2026",
     "objet_consultation": "Acquisition de pièces de rechange pour compresseur COMPAIR SIRIUS (16 postes)",
     "dernier_delai": "10/12/2026 11:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261104126",
-    "acheteur_public": "Conseil régional de Sidi Bouzid",
-    "date_publication": "18/11/2026",
-    "objet_consultation": "القيام بالدراسة الجيوتقنية: لقطعة الأرض المخصصة لمشروع بناء مبيت جامعي بسيدي بوزيد للمرة الثانية",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261104124",
-    "acheteur_public": "Conseil régional de Sidi Bouzid",
-    "date_publication": "18/11/2026",
-    "objet_consultation": "القيام بالدراسة الجيوتقنية: لمشروع تهيئة المقر القديم للمنطقة الجهوية للأمن الوطني بسيدي بوزيد للمرة الرابعة",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -13028,7 +14028,7 @@
     "acheteur_public": "Société de Transport Des Hydrocarbures Par Pipelines de Tunis",
     "date_publication": "17/11/2026",
     "objet_consultation": "Acquisition des conteneurs pour la collecte des déchets,",
-    "dernier_delai": "09/12/2026 10:00",
+    "dernier_delai": "15/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -13152,14 +14152,6 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261103651",
-    "acheteur_public": "Cité des Sciences à Tunis",
-    "date_publication": "17/11/2026",
-    "objet_consultation": "Réalisation d’une mission d’audit de sécurité du nouveau Site Web de la Cité des Sciences à Tunis.",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261103633",
     "acheteur_public": "Commune Sidi Ismail",
     "date_publication": "17/11/2026",
@@ -13224,27 +14216,11 @@
     "categorie": "shopping_mall"
   },
   {
-    "numero_consultation": "S20261103528",
-    "acheteur_public": "Compagnie des Phosphates de Gafsa",
-    "date_publication": "17/11/2026",
-    "objet_consultation": "اقتناء مواد مكتبية",
-    "dernier_delai": "08/12/2026 16:00",
-    "categorie": "shopping_mall"
-  },
-  {
     "numero_consultation": "S20261103526",
     "acheteur_public": "Compagnie des Phosphates de Gafsa",
     "date_publication": "17/11/2026",
     "objet_consultation": "اشغال اصلاح سور الواجهة الامامية بادارة الصيانة والعتاد",
     "dernier_delai": "12/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261103525",
-    "acheteur_public": "Compagnie des Phosphates de Gafsa",
-    "date_publication": "17/11/2026",
-    "objet_consultation": "صيانة دورية للمسكن الوظيفي 10 مكرر بحي العصري المتلوي",
-    "dernier_delai": "09/12/2026 10:00",
     "categorie": "shopping_mall"
   },
   {
@@ -13533,38 +14509,6 @@
     "date_publication": "10/11/2026",
     "objet_consultation": "حول صيانة محركات حرارية لمولدات كهربائية",
     "dernier_delai": "15/12/2026 09:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261101541",
-    "acheteur_public": "Commune Ech-Charayaa- Machrek Ech-Chams",
-    "date_publication": "09/11/2026",
-    "objet_consultation": "Demande de consultation pour la troisième fois concernant l'acquisition de matériel de nettoyage et d'entretien des routes, en particulier « camion-citerne de vidange de puits d'eau usagé numéro 01 ».",
-    "dernier_delai": "09/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261101501",
-    "acheteur_public": "Centre De Formation Professionnelle Des Pêches Tabarka",
-    "date_publication": "09/11/2026",
-    "objet_consultation": "Acquisition de denrées alimentaires au profit du centre au cours de l'année administrative 2027",
-    "dernier_delai": "14/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261101385",
-    "acheteur_public": "Commune Zouiet Kontoch",
-    "date_publication": "06/11/2026",
-    "objet_consultation": "l'instalation d'un system photovoltaique",
-    "dernier_delai": "10/12/2026 10:00",
-    "categorie": "shopping_mall"
-  },
-  {
-    "numero_consultation": "S20261101154",
-    "acheteur_public": "Institut National Des Grandes Cultures",
-    "date_publication": "06/11/2026",
-    "objet_consultation": "Maintenance des stations météorologiques automatiques de l’ONGRN, remplacement des batteries, préparation du DAO d’acquisition des équipements et produits climatologiques",
-    "dernier_delai": "10/12/2026 09:30",
     "categorie": "shopping_mall"
   }
 ]
